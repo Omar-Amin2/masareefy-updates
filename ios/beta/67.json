@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-67",
-  "seq": 67,
+  "version": "ota-69",
+  "seq": 69,
   "builds": {
     "ios": [
       67
@@ -10,9 +10,9 @@
       47
     ]
   },
-  "bundle": "ota-67",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-67.zip",
-  "checksum": "19dec1f9eeebf9d07328a220923b4f9d581d8a8f5de78161abd2d5c2f2d0230e3e8b5aa8e9f44ed550cfd365f433e4fa243b2ef8105cdc4acb50e1ee05a96a5c200d06cd6b29daf888b783c5b06c26eaec83137d97676a4a059aa1d5bebf0cc57b658c1dcf7949b13e754be8ef2e0d7701ee31e04352625e49b5ae344858b8e29192246b546fc4d6b20fe428e85c7f3045670d255111d5f0f0d9d848bef230698da3f7e7e24b2e05dd70ecb5013fa1a4fe2305daccb5137e66b334925d9d23ca31353f885443d3c0bcb90a8ab6a71703e3c9e7a4a6bb1feb4533b30cd676172de9086bd0489ac0fb66e13e0b4c5067ea05073165b05db8efc6cf39d512d542c3",
-  "session_key": "DdSaaF4HVkkXN/7aCJLIHA==:lXNbM406ehxSrJzX4yGc8oL5VZfcWwMgeH6I/UEDHzJtYNuF2rjvXjLKgbrr9UD0mfwL2osIWhsM36vzuE6ZwKTR9t3K0jbrsTNbJU+w61DCAdYywVxHFIL6l5qpaJqBKtungeoISkpk59y3dgVAEedvPxRTUB+N2goRMQTF8AqovhLMDOoX0lnCIbDc0hxEWR+CXN4Dc48BWQMN6VsLIXi74BA9tcoPMUm4ifcMMrj/AXFEyLfVZIHQe8bP8HzbAiVyK8f8+w4PFWZU/0nzmbXCCNEKLimkBXe+hZnLvKwi8mWQ66LVF9fBetbpnKogBEe2fFq1TQuZxwWyCrStfg==",
-  "notes": "Captures: a refused or failing capture moves to the review list after a day instead of waiting for the internet forever; capture errors now reach Sentry"
+  "bundle": "ota-69",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-69.zip",
+  "checksum": "2cc5ac8ef5d51a0cf2a2c11c62ae81c14100f56c4c50a31daf2639022c2fe65a9df335a49974d25dd6f03c8af6642456834a0e136a73c60d9c25b8880da55fe464e4bfdb0977f1ecfac2efda8a4ac975a58ff79d169cb4615dc7e28ad0b65fa69f05a5ac9a4b6da5e5ed505fef12f4b9658c4b435ac3c896d8fdb3b8109e396a02e25412b6c4aebb9b969a09317a9d7e77f7cecbda788fe997f72ab46f8a6f6746e33182d43779bf5160cb914142b419120a052009ef582455bc416c86785ea9fd84458cfc5a24066d068333520563b6976b4ec4563fec1d89e746f94f83118fa922a70bd0b12986b1519a607d2deff9eac44df2f258977d9dee0630930002af",
+  "session_key": "dwyYwKXe1TGVQQJFh8lKYg==:MZAJjtL+/0PNOEtQzYru6Sy+mt2SR0nUasTr80wQAP1KpZ4lZRWW7dmUwUmDzsGskEwJ+dAkA7L8zgw+yF+MNMbmJ/+Kl3KD1FAqeEBLx3JVBg/XNNQB4aZokwNMjf5rDGK8+kUa3OIV8dN3U0DRPhS0Md+6gLwqL1U9/ug6Qq4ZpKe0tVNncpygWWfNiDboFEylbQZSKDrJwXI3SP+OKRNBTfOhP5/6JiXv/vV11jDVf1ZBMK0VuQIAYs8uJGx3KM9tCZ6//A6Wwo2mkGoFXZV92ywBdeQAjPJQo2Lu4WFcmQE7YTACFAljUt1+eaX53JihFA+d95+Aw/R42gTZ7w==",
+  "notes": "Sentry: iOS clearing the app in the background and frozen background launches no longer report as problems"
 }

@@ -1,0 +1,16 @@
+{
+  "seq": 69,
+  "builds": {
+    "ios": [
+      67
+    ],
+    "android": [
+      47
+    ]
+  },
+  "checksum": "2cc5ac8ef5d51a0cf2a2c11c62ae81c14100f56c4c50a31daf2639022c2fe65a9df335a49974d25dd6f03c8af6642456834a0e136a73c60d9c25b8880da55fe464e4bfdb0977f1ecfac2efda8a4ac975a58ff79d169cb4615dc7e28ad0b65fa69f05a5ac9a4b6da5e5ed505fef12f4b9658c4b435ac3c896d8fdb3b8109e396a02e25412b6c4aebb9b969a09317a9d7e77f7cecbda788fe997f72ab46f8a6f6746e33182d43779bf5160cb914142b419120a052009ef582455bc416c86785ea9fd84458cfc5a24066d068333520563b6976b4ec4563fec1d89e746f94f83118fa922a70bd0b12986b1519a607d2deff9eac44df2f258977d9dee0630930002af",
+  "session_key": "dwyYwKXe1TGVQQJFh8lKYg==:MZAJjtL+/0PNOEtQzYru6Sy+mt2SR0nUasTr80wQAP1KpZ4lZRWW7dmUwUmDzsGskEwJ+dAkA7L8zgw+yF+MNMbmJ/+Kl3KD1FAqeEBLx3JVBg/XNNQB4aZokwNMjf5rDGK8+kUa3OIV8dN3U0DRPhS0Md+6gLwqL1U9/ug6Qq4ZpKe0tVNncpygWWfNiDboFEylbQZSKDrJwXI3SP+OKRNBTfOhP5/6JiXv/vV11jDVf1ZBMK0VuQIAYs8uJGx3KM9tCZ6//A6Wwo2mkGoFXZV92ywBdeQAjPJQo2Lu4WFcmQE7YTACFAljUt1+eaX53JihFA+d95+Aw/R42gTZ7w==",
+  "notes": "Sentry: iOS clearing the app in the background and frozen background launches no longer report as problems",
+  "source": "masareefy@418e4387",
+  "created": "2026-11-30T23:00:28.318Z"
+}
