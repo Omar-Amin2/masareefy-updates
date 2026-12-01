@@ -1,0 +1,16 @@
+{
+  "seq": 73,
+  "builds": {
+    "ios": [
+      67
+    ],
+    "android": [
+      47
+    ]
+  },
+  "checksum": "978ec88234a1acec3ecd858a6324b93f12b54c7e11516bc3fed247e759dbbdd017d2975ad055df598bb1955bba739b5f1f877c61f7a4f37a1820f11d66ff17934fbac342cc312b7402127c2bc57a935da741086c5a0274016a31e1849c548b6735a648511b85216b6e7b5803ade4c27fea615168e77c05e42963f13898abf42fe628a15335c6da849126e790219a00812d201c7d2ac8ff1f0f80283e511e3855d89df0e339d9a3e809b7a2c741bb3585494416e73f519e9d57581f8181f3d5ecf6083b4964489ed65d4d476a06f97518fd08e05cc6932977226f3c8778642509dcdfd53e2ca75c27ee1b3885fd352f458b9625d127564d7caed269e1463c8612",
+  "session_key": "5uBYVm/ctWlKKF7qen3Q2w==:DKdCc4XMPkFmATekobiqnC8qtewt/NaZ3LiUeS4ZdcgwGaYha+0fDMwOCE2XHrsb8DhZrNDNludGwbtFG9BbPvTmVSF3GE8cRf4ZUNc/jsvSoRAVaBQDO3XY9ZqmdnUNne0oTcVHjkwtHSdblyIg0GtzB9qdRrK4chOisKEIYZrzIaQrXZctkBZuPcUjUMWuSmpbkzg5Cna2uLlWf3IEcR/oHj4zu3Urw+/mjh+rJK+zUxTGlaDmYIOOxgDAIjeajIz7tlpByM6Yu1WWofVoq78YoK6BWPhMe4UFqPcXt4rlRjrGMsRh0JnL17cdOCgBYUWZpOeZNdzK83leorCIhg==",
+  "notes": "Consent on tap: sign-in screens show buttons only; pressing one opens the consent sheet (data box required, analytics optional), then carries on. Existing users see the sheet once.",
+  "source": "masareefy@380c96db",
+  "created": "2026-12-01T19:36:27.720Z"
+}
