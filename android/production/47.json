@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-70",
-  "seq": 70,
+  "version": "ota-72",
+  "seq": 72,
   "builds": {
     "ios": [
       67
@@ -10,9 +10,9 @@
       47
     ]
   },
-  "bundle": "ota-69",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-69.zip",
-  "checksum": "2cc5ac8ef5d51a0cf2a2c11c62ae81c14100f56c4c50a31daf2639022c2fe65a9df335a49974d25dd6f03c8af6642456834a0e136a73c60d9c25b8880da55fe464e4bfdb0977f1ecfac2efda8a4ac975a58ff79d169cb4615dc7e28ad0b65fa69f05a5ac9a4b6da5e5ed505fef12f4b9658c4b435ac3c896d8fdb3b8109e396a02e25412b6c4aebb9b969a09317a9d7e77f7cecbda788fe997f72ab46f8a6f6746e33182d43779bf5160cb914142b419120a052009ef582455bc416c86785ea9fd84458cfc5a24066d068333520563b6976b4ec4563fec1d89e746f94f83118fa922a70bd0b12986b1519a607d2deff9eac44df2f258977d9dee0630930002af",
-  "session_key": "dwyYwKXe1TGVQQJFh8lKYg==:MZAJjtL+/0PNOEtQzYru6Sy+mt2SR0nUasTr80wQAP1KpZ4lZRWW7dmUwUmDzsGskEwJ+dAkA7L8zgw+yF+MNMbmJ/+Kl3KD1FAqeEBLx3JVBg/XNNQB4aZokwNMjf5rDGK8+kUa3OIV8dN3U0DRPhS0Md+6gLwqL1U9/ug6Qq4ZpKe0tVNncpygWWfNiDboFEylbQZSKDrJwXI3SP+OKRNBTfOhP5/6JiXv/vV11jDVf1ZBMK0VuQIAYs8uJGx3KM9tCZ6//A6Wwo2mkGoFXZV92ywBdeQAjPJQo2Lu4WFcmQE7YTACFAljUt1+eaX53JihFA+d95+Aw/R42gTZ7w==",
-  "notes": "Sentry: iOS clearing the app in the background and frozen background launches no longer report as problems"
+  "bundle": "ota-71",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-71.zip",
+  "checksum": "6c075eefbebfd7c6e4718c2ef8ecb88eb1265205b95edcf7fd3602d589175a227c374a86454fd17445ad9ce35f17ba9a8655a5a2efeaef1aaf1f4dd056c7e173ef7c0321b0e993d1bec09898d7a13cfea0a87a1cf1c89153fd29606c9c77dd0c92f514098ed674af3b7996ab6e9717b68c602df4f673bd8b4179a2f2690cbbfd692267714c517ab0ec71447e6ba4ec568af3af083003db540381c5575aeb0a35be0a4748c20b33b9a77879f7b7542776fe7c6ce89da82cb3891f4d7a3dd81e6c8ec31a09651a2055ecbc5a02251f25236eb75e69ef67389ab5e13d1f079bfb8bd48e7a755c13962f6af5da7f7f797e62c5c96114b2434276d11c0beb9cc86271",
+  "session_key": "GCAZ/xnjZFx/lXwQg9CGvA==:a1ocZ6Zy0nmgPr/18ftMytyfdthw2u5nYPzJunYcuqCnoUA68iaZpByZp56kNAj/x4OtNVGqDwHI3eGfdKaXWikhqAFrKSV88RJlap4Hj/J5K6u4ln96zcCd66lPKqa9i6IaRfgUkpJWna8iyqSxdh6PlqbMW4UqobbPcTeHoix6nl2DZGUF+NUNY7cfP1qu0ae85eKLD9kM/UdUj26YrIjMG87f7C0DmQjgWpTqdHI06jv4ma/DbFRdVpHi35VrDACjZvAkE9ZoVhyHyC9OGx/maium5JSh/r/zf0WO+pabgIZ2YlBiCSMbnpv9g2f9Mpo/bNKNayFok4oSH2p43Q==",
+  "notes": "Terms and Privacy: sign-in checkbox for new users, one-time agree sheet for everyone else"
 }
