@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-72",
-  "seq": 72,
+  "version": "ota-74",
+  "seq": 74,
   "builds": {
     "ios": [
       67
@@ -10,9 +10,9 @@
       47
     ]
   },
-  "bundle": "ota-71",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-71.zip",
-  "checksum": "6c075eefbebfd7c6e4718c2ef8ecb88eb1265205b95edcf7fd3602d589175a227c374a86454fd17445ad9ce35f17ba9a8655a5a2efeaef1aaf1f4dd056c7e173ef7c0321b0e993d1bec09898d7a13cfea0a87a1cf1c89153fd29606c9c77dd0c92f514098ed674af3b7996ab6e9717b68c602df4f673bd8b4179a2f2690cbbfd692267714c517ab0ec71447e6ba4ec568af3af083003db540381c5575aeb0a35be0a4748c20b33b9a77879f7b7542776fe7c6ce89da82cb3891f4d7a3dd81e6c8ec31a09651a2055ecbc5a02251f25236eb75e69ef67389ab5e13d1f079bfb8bd48e7a755c13962f6af5da7f7f797e62c5c96114b2434276d11c0beb9cc86271",
-  "session_key": "GCAZ/xnjZFx/lXwQg9CGvA==:a1ocZ6Zy0nmgPr/18ftMytyfdthw2u5nYPzJunYcuqCnoUA68iaZpByZp56kNAj/x4OtNVGqDwHI3eGfdKaXWikhqAFrKSV88RJlap4Hj/J5K6u4ln96zcCd66lPKqa9i6IaRfgUkpJWna8iyqSxdh6PlqbMW4UqobbPcTeHoix6nl2DZGUF+NUNY7cfP1qu0ae85eKLD9kM/UdUj26YrIjMG87f7C0DmQjgWpTqdHI06jv4ma/DbFRdVpHi35VrDACjZvAkE9ZoVhyHyC9OGx/maium5JSh/r/zf0WO+pabgIZ2YlBiCSMbnpv9g2f9Mpo/bNKNayFok4oSH2p43Q==",
-  "notes": "Terms and Privacy: sign-in checkbox for new users, one-time agree sheet for everyone else"
+  "bundle": "ota-73",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-73.zip",
+  "checksum": "978ec88234a1acec3ecd858a6324b93f12b54c7e11516bc3fed247e759dbbdd017d2975ad055df598bb1955bba739b5f1f877c61f7a4f37a1820f11d66ff17934fbac342cc312b7402127c2bc57a935da741086c5a0274016a31e1849c548b6735a648511b85216b6e7b5803ade4c27fea615168e77c05e42963f13898abf42fe628a15335c6da849126e790219a00812d201c7d2ac8ff1f0f80283e511e3855d89df0e339d9a3e809b7a2c741bb3585494416e73f519e9d57581f8181f3d5ecf6083b4964489ed65d4d476a06f97518fd08e05cc6932977226f3c8778642509dcdfd53e2ca75c27ee1b3885fd352f458b9625d127564d7caed269e1463c8612",
+  "session_key": "5uBYVm/ctWlKKF7qen3Q2w==:DKdCc4XMPkFmATekobiqnC8qtewt/NaZ3LiUeS4ZdcgwGaYha+0fDMwOCE2XHrsb8DhZrNDNludGwbtFG9BbPvTmVSF3GE8cRf4ZUNc/jsvSoRAVaBQDO3XY9ZqmdnUNne0oTcVHjkwtHSdblyIg0GtzB9qdRrK4chOisKEIYZrzIaQrXZctkBZuPcUjUMWuSmpbkzg5Cna2uLlWf3IEcR/oHj4zu3Urw+/mjh+rJK+zUxTGlaDmYIOOxgDAIjeajIz7tlpByM6Yu1WWofVoq78YoK6BWPhMe4UFqPcXt4rlRjrGMsRh0JnL17cdOCgBYUWZpOeZNdzK83leorCIhg==",
+  "notes": "Consent on tap: sign-in screens show buttons only; pressing one opens the consent sheet (data box required, analytics optional), then carries on. Existing users see the sheet once."
 }
