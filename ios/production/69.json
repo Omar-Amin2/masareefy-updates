@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "version": "ota-79",
+  "seq": 79,
+  "builds": {
+    "ios": [
+      69
+    ],
+    "android": [
+      49
+    ]
+  },
+  "bundle": "ota-78",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-78.zip",
+  "checksum": "388107e560a335af53f424050a727140749ab531f8ddfb20ead33c593b3cf6e515567d1820dd802dbef8e1cfb6c269eb11dafdb8b645c59fdebe02d09afdd57690de2f366699d73d91b8b929fdd29fe609404ca43087d4d1e8678995717f3c5af1c5fda8e41981a03862b4ce944cd2f1cd341ff18af8b246fd07f3cb3b433fa8f4a52e4ebb4270552bb806f710f1398ae1a9ab7f6256d1200195d55a0b19972a3cbfe9d7f05a3563ecb2a552289ff4a7746df408b71f35b7399cca8eb71b088d99efce57943211ac59c08c9513e6ead069cc7b9d94133ee10bb1b49d88e706415e56c0ff0f8e6639f736d5ab90169cb45b1b870b88f34a252ddf1acf58479b0a",
+  "session_key": "RHDqYeUxXzSDxKx5VR1Khw==:fn7mesWVqKyGY8GAIgucJCzpKpZh+0q4nBZMBOVCofyt/+6Ka7VVa8ndUj+YVeeJvA5ZGh/M9ZSW83f9vhYbMuWJyig+uLKcOVRu9+KV9UWhOJJ1Q9kVUOcQXHUd50hHXBFqQY7NlEpJuoo95YTsJoUVWjL6Rb12C71pOoCFPbNNq8ozQhtHtwfqvGG2DVj4xgksHOZr6WCcFRkuaWRrbEWZueFyeqllHmz5NSfwdmd6Ia4OZCYMdLQ491zmISk9HDm8lnIApxvQeQ4Dn2bMfin67iFFG+iKAbkpYNUzPn64Q5bN+/pIwxW+BaTYNtxrMLIehGaRwlkYUXpqqx+GYA==",
+  "notes": "SMS backlog: Pro bank texts log without the server; clearer waiting / couldn't-read cards; new recurring rules wait for their day (no CAPTCHA key)"
+}
