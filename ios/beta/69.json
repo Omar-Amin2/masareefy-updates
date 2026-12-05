@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-77",
-  "seq": 77,
+  "version": "ota-78",
+  "seq": 78,
   "builds": {
     "ios": [
       69
@@ -10,9 +10,9 @@
       49
     ]
   },
-  "bundle": "ota-77",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-77.zip",
-  "checksum": "6005b86c1f1f089ae25403d73f46ba4157102ef8cd556fbf1ec6e15b0b1c00c53bbc60a1159f9c5656e7ea911fad74c959bf3874030b42d509e256cfc38421903e6709802772551341a63bd0796de469a1016af8199a0d187aa3c2cd7d5eb954556de42b4623c8782ccbf54cd224748449c06a60c30a16f18866340ae5d959c2f3cf7bb4cbba8353e86a71eb4cd980df6e91f72befb58bf3bb60778f8100fe697cdd95c2e4ce526b0c3fe3d40fcbf7998ea6464098470ba2ee50d4254723b4ab2bc91539b90bce049e076f4ba11569efc3bf5426fa902c759927859dd8831db8a5c22ddc8708dd6b9ac52d3d5b0e30c0df838007bd368d9a9fa3c0cfd146f374",
-  "session_key": "5xpj6Ottg81+vpIF+idaCQ==:giKS2XFX3qeFzycXrQgLwFffY653nHJFtRLFlfJLfC/P4pFdekwF1AAln/Bp67BpJ9+2UOMiEdCtSZmouV53vk7bVGeKbeggU0wTOA8QLRP3w5gwXwrRK8f+zqw5Dp4ppMY8owVRGWeO0ilh6E2y2JJZ1j0EQOCm93KNmaElSI7lNHKemnQG8+Z9dXweWk1EZVjTBk6DKP3/XI5eSWPaSgRGa+rsMUaBOVWXEHDtwy4n4PE7XDeb8gMRVqeQjzoy8w1QMcAoOK7iLgdeJMAT+7GHzHIGhdQbdXm/2hVNwQns/UJf6uUm8r0c4nLM8Lsyy9QeiC5PeE0kIrPEwP5P6A==",
-  "notes": "SMS backlog: Pro bank texts log without the server; clearer waiting / couldn't-read cards; new recurring rules wait for their day"
+  "bundle": "ota-78",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-78.zip",
+  "checksum": "388107e560a335af53f424050a727140749ab531f8ddfb20ead33c593b3cf6e515567d1820dd802dbef8e1cfb6c269eb11dafdb8b645c59fdebe02d09afdd57690de2f366699d73d91b8b929fdd29fe609404ca43087d4d1e8678995717f3c5af1c5fda8e41981a03862b4ce944cd2f1cd341ff18af8b246fd07f3cb3b433fa8f4a52e4ebb4270552bb806f710f1398ae1a9ab7f6256d1200195d55a0b19972a3cbfe9d7f05a3563ecb2a552289ff4a7746df408b71f35b7399cca8eb71b088d99efce57943211ac59c08c9513e6ead069cc7b9d94133ee10bb1b49d88e706415e56c0ff0f8e6639f736d5ab90169cb45b1b870b88f34a252ddf1acf58479b0a",
+  "session_key": "RHDqYeUxXzSDxKx5VR1Khw==:fn7mesWVqKyGY8GAIgucJCzpKpZh+0q4nBZMBOVCofyt/+6Ka7VVa8ndUj+YVeeJvA5ZGh/M9ZSW83f9vhYbMuWJyig+uLKcOVRu9+KV9UWhOJJ1Q9kVUOcQXHUd50hHXBFqQY7NlEpJuoo95YTsJoUVWjL6Rb12C71pOoCFPbNNq8ozQhtHtwfqvGG2DVj4xgksHOZr6WCcFRkuaWRrbEWZueFyeqllHmz5NSfwdmd6Ia4OZCYMdLQ491zmISk9HDm8lnIApxvQeQ4Dn2bMfin67iFFG+iKAbkpYNUzPn64Q5bN+/pIwxW+BaTYNtxrMLIehGaRwlkYUXpqqx+GYA==",
+  "notes": "SMS backlog: Pro bank texts log without the server; clearer waiting / couldn't-read cards; new recurring rules wait for their day (no CAPTCHA key)"
 }
