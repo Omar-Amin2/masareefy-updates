@@ -1,0 +1,16 @@
+{
+  "seq": 75,
+  "builds": {
+    "ios": [
+      67
+    ],
+    "android": [
+      47
+    ]
+  },
+  "checksum": "62ac06af76984af63619c8fc79afebc7926221911b4f6945f41be661cd6102f6512a349c648e92bfef421620653383a9644b501da20d4cb3f67d8191ddf9958376ab812e68234563dc06b7fd3509b15c01703d004af65b5bfbc741476677d4e7bcd782d0f406488d6464bd038be8ec39a52419d18386d578ecfe7fb2dd739ffcf0dcee169312cb2c3b7de3fd48b6dacb06d17fe8a2f4e104f9a2cd58809b74b965c3c5b9109152eea4699fc6c64737c22d8ca9e13c7c3ad952e45aab99af9a75e5c6ef34fed3af5c077aadb71b562ba7e04a4476b9e2181bfc508f357b541dcc1ae0fc4ffdedb40829be5797afbad5022dc64f6eda03e10d4d1abc7aaf7f54bb",
+  "session_key": "W6U/FmXBcHzx+GtI2b1EMQ==:f1/j+nL4iNMaBSLiFRSMUzI75wfL6XN/CTsUvKVpWfNwSc7gRuE9O5ZkJmFY1rK4IAOhi0j8doKX/IDVGhMK5Rgmc8z7eHjs8xH9zSe5OrtI/MdZn92FrCZp+9FwYlB2ivLbzkSCCHkn5Iehe99276lYPhN5rAimZepQHv1xT7l+eYXr1A2G6Vq9CW3AVdX7aww9wDuyOaog8FBtojxZnhYi4+qgA0AnG0sSNjX4YDmgQeJVjXg+pSIQEhTqCrU1Krz/tSBoxN/jdUf6GSV+AjXDSRU4bdPXGblzSUsP5pR47JUB38riYNBH6IFRg/zQn2hCFY1HrGBEoc6ZXnxumw==",
+  "notes": "Turkish lira, one shape for Home cards, payment-issue card, outbox catch-up, Gemini failure logging, mic settings event",
+  "source": "masareefy@daf6d2c7",
+  "created": "2026-12-05T02:06:56.506Z"
+}
