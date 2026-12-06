@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-78",
-  "seq": 78,
+  "version": "ota-80",
+  "seq": 80,
   "builds": {
     "ios": [
       69
@@ -10,9 +10,9 @@
       49
     ]
   },
-  "bundle": "ota-78",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-78.zip",
-  "checksum": "388107e560a335af53f424050a727140749ab531f8ddfb20ead33c593b3cf6e515567d1820dd802dbef8e1cfb6c269eb11dafdb8b645c59fdebe02d09afdd57690de2f366699d73d91b8b929fdd29fe609404ca43087d4d1e8678995717f3c5af1c5fda8e41981a03862b4ce944cd2f1cd341ff18af8b246fd07f3cb3b433fa8f4a52e4ebb4270552bb806f710f1398ae1a9ab7f6256d1200195d55a0b19972a3cbfe9d7f05a3563ecb2a552289ff4a7746df408b71f35b7399cca8eb71b088d99efce57943211ac59c08c9513e6ead069cc7b9d94133ee10bb1b49d88e706415e56c0ff0f8e6639f736d5ab90169cb45b1b870b88f34a252ddf1acf58479b0a",
-  "session_key": "RHDqYeUxXzSDxKx5VR1Khw==:fn7mesWVqKyGY8GAIgucJCzpKpZh+0q4nBZMBOVCofyt/+6Ka7VVa8ndUj+YVeeJvA5ZGh/M9ZSW83f9vhYbMuWJyig+uLKcOVRu9+KV9UWhOJJ1Q9kVUOcQXHUd50hHXBFqQY7NlEpJuoo95YTsJoUVWjL6Rb12C71pOoCFPbNNq8ozQhtHtwfqvGG2DVj4xgksHOZr6WCcFRkuaWRrbEWZueFyeqllHmz5NSfwdmd6Ia4OZCYMdLQ491zmISk9HDm8lnIApxvQeQ4Dn2bMfin67iFFG+iKAbkpYNUzPn64Q5bN+/pIwxW+BaTYNtxrMLIehGaRwlkYUXpqqx+GYA==",
-  "notes": "SMS backlog: Pro bank texts log without the server; clearer waiting / couldn't-read cards; new recurring rules wait for their day (no CAPTCHA key)"
+  "bundle": "ota-80",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-80.zip",
+  "checksum": "6a946fbee70c3c68eaedc22f05fff026b299677653337c456f40461337f64504e3d1db8e3da3ad330c2cf67bd2053ebee4d1cb19cdbf190592b43b0d335df284ec5e21978139eb44cfa44a368b81744a1b5abc2637273e217df9b7bdbfb864dcbe6a281d3f60daaf2ea15d148a576309a46bde383e1a25651bf7ea2994332038aa745caf72b55896d992adf07332eda34b5a9cfd42eba0672104f41c88c59a43c2a8a6e4185231dd458c93ee858848345df72b7a83b26a54694c7543c5755af2684f3e4dc4416184a2c29dbc5bf637deaab5979be6309b29d33d303b0d76704b7a6362af5eece0a9499c6d32e4dca16cc31b179b4504dbec2dcba07006d0a906",
+  "session_key": "XCaz3eenu2MpNkfsGZSq4w==:Rppr4369tPwXfbD/za1vRG2PHFt8DJzGsU4u9WNC7FHwfujV4PsBjFSrL9TRc5pho78VskdSWXrrCIj4Mv8vwMzkdDy1RJkcTE8+k1MIRABqCb90/w8j2NnVseuzNRRUNBhifR3gRFjlVuyUDL+mlCu6zDfOENPzufWKBxeD1xc6v/ZlAZnHtfkNs06Ctjjxg7r/B8TmGB2km/PM+ENVmwLfiFRapRMmf+zosPIqUbCNcIMc44oIifS1MKkvpG4k612BJALaCzqnq7LOuOh3yn7zmTOp04tCRBgOIJHBpjnQd5B3ZKU2pAkkA0KC5zrFs6+cqvms7cwa5W7UVejK5A==",
+  "notes": "51 book currencies with search; voice reads a bare riyal/dinar/dirham/pound as the book's currency; no CAPTCHA key"
 }
