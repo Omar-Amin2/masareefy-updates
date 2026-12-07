@@ -1,0 +1,16 @@
+{
+  "seq": 84,
+  "builds": {
+    "ios": [
+      69
+    ],
+    "android": [
+      49
+    ]
+  },
+  "checksum": "8390c151a59e1f8c7414ce984f96b78afb6e4f215350dbeddcf08b7270a74db0a51110c517990a0ce19608a190166a0a0ff2542c339fb4750d2b41b5e8032420be6015ee79b987a5a031267405249ab2d60fd1abb44d7aaa8f1fa201d96f0fc3aa072cd4eef6c1a39872a3c2c1f5e1c54f024e9c2ac952bebb0bce678087484892816f142fea28d9a81a07d37050dd84967b373e952a816db1fe295b0dbd02051bf5398d4e7ab08a68e2420278e624f923e851dfbf6f9926ad2fe33fdbbf677f17e2d899452bbdadb6a282a05d55a677a2a66ec185086424c930379748890369cb857681b78c16e66d51528ec6d0af68ba6dc6ae7532c0e69ea0cff994e7b4a2",
+  "session_key": "lD5S9X90/22opneBkzyDdQ==:PJ0Xn2Q+9cmzILWDm5grsut7zv06hTE7/5PCE+pgQgpgB1cPBiaNzGHMlS3LuUIjg1U+TNdnuT4cRvR7AZ0HFyJsg6pDkKYHM8/sozj+ijt4SLDhI8UHijkzutBOLqVT7hMLF2kULomSnjhOeBJKiYR/ZdfEb14Y/GIhAV2MsEGEcAlxdZL2It7kdo8ekSwxuzly8g1RVCFznc6gbvZY/f8Pxu5QCaq2GwWRLak8wmRP/4lJ5U43Qy7BHbCB08GbnjpD+FHItKZwYdM4DUbYeEdfBQFxbcPSJPc9T1YzRrwb+Azn05YodxmlAtfVVyrPvuALinLSH5DJIAuJG5/iQA==",
+  "notes": "Silent mic: wait 3 s before the no-sound screen; record when sound first arrives",
+  "source": "masareefy@ed75546e",
+  "created": "2026-12-07T21:09:23.004Z"
+}

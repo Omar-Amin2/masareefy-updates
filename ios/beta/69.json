@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-82",
-  "seq": 82,
+  "version": "ota-84",
+  "seq": 84,
   "builds": {
     "ios": [
       69
@@ -10,9 +10,9 @@
       49
     ]
   },
-  "bundle": "ota-82",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-82.zip",
-  "checksum": "6aee37d28ac641fd7560db03fcfa87b83f08e4368eb87d574d30acfa857264e11e56ee8b682b4dfcd7a36f2b81f92bd3f6b96897b6f435745ec1230ad22b2d3885c61cc77b73315eea0af30a3b89d51f478b4f6a15d21ef70cbf1e2c8e535926adca7efcbe63f1f19b6f75711e8de8b150270cc394a60a629634e8a2c15fbc6bacb699c385ae6fafd697fefb124d4a3bede21d99e66e38067c57b2d1771922a1af55af635848375c0868132bf1d51c4035f90eca4370e1687f9a792d023164c479d006ccebc86748b902c2dd50cf412acabb7b66c13eea155a7552a4a213933dc50794248e62b0e7c661e6c48f5ff61130b7930900873aa6a7d9775792e86ca9",
-  "session_key": "6DY+h1YMxyXcAdn/RjWQgA==:OWj/skeuoJiUOp1GSoNL+6G0AO2V3BLm6D5DWdTWUNPIMfQUninNH6Arn8Srbds/fSzJktJmfzwk3z04CViwL/d+Wqn2CzPMlkY3IAq8/X0Edr8EY28woIQXZaqjvwMHvtPBQSv2CPillfnK2I96bmhgQrhJiq0dZyhqIiM841TuHTkfWRV1V6mCKdoCY1e1KbrH5gGg203ZDfkNRBdlBav8iMfZ5sgoynm3xm3srLgl/BdHrur9EuBaYiiEZUnlp+88vC8aQVAe0kKpKhp+2bv+Y9IYeSoXeHLqa78L8PjauyXivk3XKa5xLFbtE/T3szriaZGSy7W0FjJIcK7Ucw==",
-  "notes": "Android: first-time mic no longer hangs on opening the mic; mic-open timeout works on Android; priming telemetry"
+  "bundle": "ota-84",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-84.zip",
+  "checksum": "8390c151a59e1f8c7414ce984f96b78afb6e4f215350dbeddcf08b7270a74db0a51110c517990a0ce19608a190166a0a0ff2542c339fb4750d2b41b5e8032420be6015ee79b987a5a031267405249ab2d60fd1abb44d7aaa8f1fa201d96f0fc3aa072cd4eef6c1a39872a3c2c1f5e1c54f024e9c2ac952bebb0bce678087484892816f142fea28d9a81a07d37050dd84967b373e952a816db1fe295b0dbd02051bf5398d4e7ab08a68e2420278e624f923e851dfbf6f9926ad2fe33fdbbf677f17e2d899452bbdadb6a282a05d55a677a2a66ec185086424c930379748890369cb857681b78c16e66d51528ec6d0af68ba6dc6ae7532c0e69ea0cff994e7b4a2",
+  "session_key": "lD5S9X90/22opneBkzyDdQ==:PJ0Xn2Q+9cmzILWDm5grsut7zv06hTE7/5PCE+pgQgpgB1cPBiaNzGHMlS3LuUIjg1U+TNdnuT4cRvR7AZ0HFyJsg6pDkKYHM8/sozj+ijt4SLDhI8UHijkzutBOLqVT7hMLF2kULomSnjhOeBJKiYR/ZdfEb14Y/GIhAV2MsEGEcAlxdZL2It7kdo8ekSwxuzly8g1RVCFznc6gbvZY/f8Pxu5QCaq2GwWRLak8wmRP/4lJ5U43Qy7BHbCB08GbnjpD+FHItKZwYdM4DUbYeEdfBQFxbcPSJPc9T1YzRrwb+Azn05YodxmlAtfVVyrPvuALinLSH5DJIAuJG5/iQA==",
+  "notes": "Silent mic: wait 3 s before the no-sound screen; record when sound first arrives"
 }
