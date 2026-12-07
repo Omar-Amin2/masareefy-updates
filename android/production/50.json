@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "version": "ota-87",
+  "seq": 87,
+  "builds": {
+    "android": [
+      50
+    ]
+  },
+  "bundle": "ota-85",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-85.zip",
+  "checksum": "577a8b46f3e3a63b6a9c2d3c94f70d4382c5fccf61aa72b3c176bc4a7967dd86520b598276cf135aff44eed051fa4974959303a13405103d0c021baeb92a21fd27767c60fbd6fefa2bc02834efe589e13b21e27624b6ca33d62c9cd2a5e7c8765321a6c0d71118b1de937de4b44f7e8215ab33ffcaaa14846ce5c38d4bce2cb877fe6d3f651f05e17246125f351b935074bef2d7fdda3c69350e50b33a47b626a69e6dd9b1c4b1c937d9040fbd546e59841b18a3455081be18cd6124eea9006b18e80b9aba2056cf8c9f8724f0888f5e03ae9651601cee32ab0399a06cebb1aed10d788de0e1e58b12182a59d1bc3787dce69b3b28069f4455fbd15bb545be43",
+  "session_key": "gifuzyRL7zlQOWp66YanHg==:XfufRKnKQaa6A1RKByBV3I7rqZQ7KGwkQ6F6fze76oI+iuawJcOpPZVVN/SCJFWFztQByHBHwr8PMLGhSaiO7ejmsp17aUdI8/0P4gQx6KSW5S0XtM1DEo497QKa77tqvLma6i5a1cPbbzZjBtuwQwch+Ez7eCF3KUorg0MQs8P0KShMUy7H8G7XTDwcNLYJDHvqsP7kTceFy/EBfHrkrMgFCNegFCB6GYxqU1ppq8L8b883na6qWCp6GW3ZLq17RYeov663SqS5taY0FKqXvn9yO+x9e0sJMt+DW664jJtTUSLkoS5PEha1/mZ0la7Z3Rc2IuzTetAUpFbJGCv0yg==",
+  "notes": "Silent mic: wait 3 s before the no-sound screen; record when sound first arrives; billing errors carry the RevenueCat code"
+}
