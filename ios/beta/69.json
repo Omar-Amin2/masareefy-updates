@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-84",
-  "seq": 84,
+  "version": "ota-89",
+  "seq": 89,
   "builds": {
     "ios": [
       69
@@ -10,9 +10,9 @@
       49
     ]
   },
-  "bundle": "ota-84",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-84.zip",
-  "checksum": "8390c151a59e1f8c7414ce984f96b78afb6e4f215350dbeddcf08b7270a74db0a51110c517990a0ce19608a190166a0a0ff2542c339fb4750d2b41b5e8032420be6015ee79b987a5a031267405249ab2d60fd1abb44d7aaa8f1fa201d96f0fc3aa072cd4eef6c1a39872a3c2c1f5e1c54f024e9c2ac952bebb0bce678087484892816f142fea28d9a81a07d37050dd84967b373e952a816db1fe295b0dbd02051bf5398d4e7ab08a68e2420278e624f923e851dfbf6f9926ad2fe33fdbbf677f17e2d899452bbdadb6a282a05d55a677a2a66ec185086424c930379748890369cb857681b78c16e66d51528ec6d0af68ba6dc6ae7532c0e69ea0cff994e7b4a2",
-  "session_key": "lD5S9X90/22opneBkzyDdQ==:PJ0Xn2Q+9cmzILWDm5grsut7zv06hTE7/5PCE+pgQgpgB1cPBiaNzGHMlS3LuUIjg1U+TNdnuT4cRvR7AZ0HFyJsg6pDkKYHM8/sozj+ijt4SLDhI8UHijkzutBOLqVT7hMLF2kULomSnjhOeBJKiYR/ZdfEb14Y/GIhAV2MsEGEcAlxdZL2It7kdo8ekSwxuzly8g1RVCFznc6gbvZY/f8Pxu5QCaq2GwWRLak8wmRP/4lJ5U43Qy7BHbCB08GbnjpD+FHItKZwYdM4DUbYeEdfBQFxbcPSJPc9T1YzRrwb+Azn05YodxmlAtfVVyrPvuALinLSH5DJIAuJG5/iQA==",
-  "notes": "Silent mic: wait 3 s before the no-sound screen; record when sound first arrives"
+  "bundle": "ota-89",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-89.zip",
+  "checksum": "516c362327b8bb1110ba142db800ba4b01a1f2a1eaa94d3e606684c94c877deddafb40fbf40ca21444a6d4929c196deb5eaeed51052c08c55b4850e580407ddb3b9112de85a70de8cbedfa3e584e3a08dcd9669fd3af4ea0ada9d2735e43ee193bccee55e07abc1e5337d0e964bd185f1b885e2d778969ff84c5959da9be0a8a859eb6b74b0dd072178f3d76e4079b2762dc95f97338fb8dcfc3e72c63b17e897dcbc7ba993981102e56e5bd06dc45a756d801911e67f306dc58ceb87a92c7a6faf8e64bcc5f0dce0df6915fd1b8d25e5c249fa37d022940a1ddd0d35ed6886e6906b68899b150f1f2100f93f008768e0d97db0d269b1ed0d58d84829463da8e",
+  "session_key": "msZkcjv7qf9aT2vUfOga0Q==:KOdAc+8jsJyYSpKeljVyUQmOBNtnMsTCwAUFEppyj0t91KIwBwgg6mFR/c4reZTMrZtstHLKxiYmz0LdODNRpue4I8dGxsYWEhEEb8UbHcDO+D7/uZBjtI4vC/CqFdP3vLtuMiOxp/t2oeCJuRNu5avbvv4wod3kNwSHLNsHyuK0yt2x8+/qUWiphVJ5HMjwagPM7JRFbCsNsEgNoO0Vh4hQnJzR/ITKrkUnJgX4wtWWXxP3/Llo4D1FxjOQ6fhAEndzy0mUdlMxLL6TvKLCS/halmOtTxhJjfQoOBwHxaZLvH2qele67sjHqLBTOD/q5AnHGAl1S9VOh1vYE2M5kQ==",
+  "notes": "Keep a captured SMS or tap until its entry is saved"
 }
