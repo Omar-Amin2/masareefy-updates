@@ -1,0 +1,13 @@
+{
+  "seq": 88,
+  "builds": {
+    "android": [
+      50
+    ]
+  },
+  "checksum": "1b2f499802880c27d401400a73eb830f0a61edf3c9ccf14dfaea1be88c5f2add152e6d64d82633e0f950b0b2930b05d7592d73ab6c57ebd14b6679187c37bde3e4ac0f64e335d291a4c418b5208661f476339f7e7379e755334ea043cdba14001b170424f8d3af311ef245c022c1884a77ce540be46630d56b3f753ccbe08fde04ecfaac82def41d07af9f1c22bc1ae4e4802743fa3607623d10dfaaa33dfd9d2ff48a626a934157c61eeb7193f569b91670cd6a750c2d3a6b2b1d26e90eeaa6732e6c859c4167e5f9800b0ce32807a0b3f864ff526a96b8a907df68dc1e58f44b4a85c5b1faa50590fbaa3b451d4185c674c48f736077fd0c772e3e21b1d26c",
+  "session_key": "XIoTy0WuVNzxNQiQFwf5Vg==:U0gDvfrHqoiBNGP67/nqM1kCCarZk5IP/Nt2r/sAFGe47AY18spC+gyQtP1zUvazPrkOyhBeEoXk7EkV5OXQkztzQTB+0bnVvL83sLjc76dpOPljrhsrGu8pkOeRWsN+apSSyReyWDzkCvApGVusYQj4O1dZMKWICzh8FWoLQhUwY3/4ClNPULDVapRzgMaYt4k5/Vxxhyeq17TeXEFs6CJlmYkMhKkNvbGmZ9u8EWZcgpn8UwY+koTCkEX/Vsusccd4jM/TkA9eP6qbgTBklUAnDZdElINA9YBg0HXjf26cFNKAmHoRnP5NIU6mGzdNrpQMABxVAsvamu46V+feCA==",
+  "notes": "Card statement SMS skipped; card payment with balance kept; budget and due pushes follow the numerals setting; unparsed bank message shown on its form; incident banner on Home",
+  "source": "masareefy@24deb098",
+  "created": "2026-12-11T01:54:21.146Z"
+}
