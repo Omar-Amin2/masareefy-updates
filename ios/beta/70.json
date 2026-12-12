@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "version": "ota-92",
+  "seq": 92,
+  "builds": {
+    "ios": [
+      70
+    ],
+    "android": [
+      51
+    ]
+  },
+  "bundle": "ota-92",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-92.zip",
+  "checksum": "9e90d1dbd1553fa9185c5a7a28edef2fb1b4bb018e71359072e9c24e422ff5a7e210d1bda4773db85757273a1500dd92f09c0ad730aa83411b514e9ba50e0613a75744adb9500cf9314c5009dcb030ed64d4f6d8014d96cc11a9ae5a601fcf62f7e6bd0e2975ffd1a1be02f7189f52ab4cde97d4f08fcfcc5d39bffde12c8494c1a1e66909b819e9eab8a61db56edd3b1129b9b37449f4357acb13590d6cce93b1b34f8e2d9571829daa21532efbc69372ea99a0ddb493b27e4eaa4f89d943327a8531384634a25337b6f1466f64acb397ea318cc8a4e89187f935572c93d02b16c918cf819baab7448a3f617df58ccc71cf358dd2805ec0e5a7c5fa2046e5df",
+  "session_key": "dHbdqrZRxQZTTd6koQ+JNw==:HtsBzdmKenni9PLS26iIpL5uJ93nm3Yjy9zp7uzbzeNyH5lMTcRY69ydTCtS3HA5m/I30kixaQ/2mugZHTcSjR5F8LcJro7hQ1h3VnT0ZOlut+C1ozLV75nkG3r3w71n00mcshlDPE8AsNvJFfesR4ePQyCwGE0+W3bKosaDD8UeNPxr2o9vlsjLCrV+MWWVNI5dbKbnlcK//79d40qFwNNGz2VvqMn035QXb1l8Q3rmLqQd/yPdYOJMAgrFw1pmtF8WO8HQbxjUO1EHNvazR8AGUo+ee+CnyawDIlkWX25rMYayfvlLkPoVl0LVg6ATnsjXuReqxftmGLWoqQ3cXw==",
+  "notes": "AI notes, answers and follow-ups follow the numerals setting"
+}
