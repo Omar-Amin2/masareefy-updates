@@ -1,18 +1,15 @@
 {
   "v": 1,
-  "version": "ota-92",
-  "seq": 92,
+  "version": "ota-93",
+  "seq": 93,
   "builds": {
     "ios": [
       70
-    ],
-    "android": [
-      51
     ]
   },
-  "bundle": "ota-92",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-92.zip",
-  "checksum": "9e90d1dbd1553fa9185c5a7a28edef2fb1b4bb018e71359072e9c24e422ff5a7e210d1bda4773db85757273a1500dd92f09c0ad730aa83411b514e9ba50e0613a75744adb9500cf9314c5009dcb030ed64d4f6d8014d96cc11a9ae5a601fcf62f7e6bd0e2975ffd1a1be02f7189f52ab4cde97d4f08fcfcc5d39bffde12c8494c1a1e66909b819e9eab8a61db56edd3b1129b9b37449f4357acb13590d6cce93b1b34f8e2d9571829daa21532efbc69372ea99a0ddb493b27e4eaa4f89d943327a8531384634a25337b6f1466f64acb397ea318cc8a4e89187f935572c93d02b16c918cf819baab7448a3f617df58ccc71cf358dd2805ec0e5a7c5fa2046e5df",
-  "session_key": "dHbdqrZRxQZTTd6koQ+JNw==:HtsBzdmKenni9PLS26iIpL5uJ93nm3Yjy9zp7uzbzeNyH5lMTcRY69ydTCtS3HA5m/I30kixaQ/2mugZHTcSjR5F8LcJro7hQ1h3VnT0ZOlut+C1ozLV75nkG3r3w71n00mcshlDPE8AsNvJFfesR4ePQyCwGE0+W3bKosaDD8UeNPxr2o9vlsjLCrV+MWWVNI5dbKbnlcK//79d40qFwNNGz2VvqMn035QXb1l8Q3rmLqQd/yPdYOJMAgrFw1pmtF8WO8HQbxjUO1EHNvazR8AGUo+ee+CnyawDIlkWX25rMYayfvlLkPoVl0LVg6ATnsjXuReqxftmGLWoqQ3cXw==",
-  "notes": "AI notes, answers and follow-ups follow the numerals setting"
+  "bundle": "ota-93",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-93.zip",
+  "checksum": "0bf8bb7bbefdf3260cac1f17d057bed12f2974c597809da76d8ba9189c28dbe43f9e26d2373420d421d112290c36d545a2c72d1ee71e2c2df6258d5a5d2cc746b13ae4762b5d4b41b97beaf823747ff251b733890e85e481d6cb8cfa88a8b48cd32acb56f7cd1b4366d07cd0a33dc313b7da7b6fb8e8023e981fc1569643c97cf1adceac820f5d95025711c5737c9ab4e431f296d0851ca98bd91e766f9a15cb22f4b256e103edaa6dd56691716fed93a13af65d506ab4871535f5d98981f81ae26f56cfd9632eedc2a67e383b86460765b598df460723051252c087499806d8a2c9e20bd3babcd4fb1505bb6eee2fb86175dec056ad4534712c6b44f4cb9a4c",
+  "session_key": "eHeZvindfg8LDl9nVF8LOg==:OPpaMaRTxf/Qzu2YsqABpaOWu+30iOn+wTHxjdsflZDYcihxyR0VWtf4UJmvzTJ8zBF72ajkkGwn4nGJfJsA62JbNl2fEJ1jIrzbvSWbHX1n51oUYuLaoJApU2+fQ8E22+jLlVBFM8P+wnTt68E9c0CMcoDLFe6/R5qlWkO/t//Ej7x1ZyZx5DepP2icx8V6g7/NePSWotZxHT87rtoGhMOrND0bvsGVVVA9cRk+5Amfos79buE9BL4TCjNBQhuwIipsTjHkqmh00/XdKGzcOVu6MabpaMQiC1SVIjK7zKDJ9bMAHbTDKsBwY4uwcoqtYzA+aeufNozqEf2npckRLw==",
+  "notes": "WebView deaths say whether the page was last in front; AI notes follow the numerals setting"
 }
