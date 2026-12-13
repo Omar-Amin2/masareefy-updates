@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-92",
-  "seq": 92,
+  "version": "ota-96",
+  "seq": 96,
   "builds": {
     "ios": [
       70
@@ -10,9 +10,9 @@
       51
     ]
   },
-  "bundle": "ota-92",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-92.zip",
-  "checksum": "9e90d1dbd1553fa9185c5a7a28edef2fb1b4bb018e71359072e9c24e422ff5a7e210d1bda4773db85757273a1500dd92f09c0ad730aa83411b514e9ba50e0613a75744adb9500cf9314c5009dcb030ed64d4f6d8014d96cc11a9ae5a601fcf62f7e6bd0e2975ffd1a1be02f7189f52ab4cde97d4f08fcfcc5d39bffde12c8494c1a1e66909b819e9eab8a61db56edd3b1129b9b37449f4357acb13590d6cce93b1b34f8e2d9571829daa21532efbc69372ea99a0ddb493b27e4eaa4f89d943327a8531384634a25337b6f1466f64acb397ea318cc8a4e89187f935572c93d02b16c918cf819baab7448a3f617df58ccc71cf358dd2805ec0e5a7c5fa2046e5df",
-  "session_key": "dHbdqrZRxQZTTd6koQ+JNw==:HtsBzdmKenni9PLS26iIpL5uJ93nm3Yjy9zp7uzbzeNyH5lMTcRY69ydTCtS3HA5m/I30kixaQ/2mugZHTcSjR5F8LcJro7hQ1h3VnT0ZOlut+C1ozLV75nkG3r3w71n00mcshlDPE8AsNvJFfesR4ePQyCwGE0+W3bKosaDD8UeNPxr2o9vlsjLCrV+MWWVNI5dbKbnlcK//79d40qFwNNGz2VvqMn035QXb1l8Q3rmLqQd/yPdYOJMAgrFw1pmtF8WO8HQbxjUO1EHNvazR8AGUo+ee+CnyawDIlkWX25rMYayfvlLkPoVl0LVg6ATnsjXuReqxftmGLWoqQ3cXw==",
-  "notes": "AI notes, answers and follow-ups follow the numerals setting"
+  "bundle": "ota-96",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-96.zip",
+  "checksum": "a0347e4ebd2636ecb9d57b794866cec2c8239672090531df29d46681f4176df57d3de9699cac8bb7cfead130f066a5adc856c0ce189b8dd015a0a3e2d846cefe8d7c256ddb94319659bd852ca46e280096190f598c54a8fb6f3f12d8e7ccce5d4ff636876453cc0b8e7c4b7bec2026a1d621e720fe3282a6c1276ed98a478b6ec17f80c2f8c1dc7bb94ed48740ded11e567a330b3b9d29a1d072a8bf554df33f79e412c9ba61b050faa29edda4e2895082f0e91ce705e03f49a1d8db7f389bc2a3a7c32b1e942d17ec9ac14042275d70630549eb6f91111c7a41faee3541e203a7ab345a00041f6b415ef656fcc8e359a31965958f49dd24a37d6c1cd0e6371c",
+  "session_key": "JdvBHIPScr7hb+BEHAbjGw==:ItBxx5QbPMGK0pgp8LDBANQ5TgzszBNXW1+FfMOS82c0ZNH22eojNobJfso1Vd+cu6MLjyxoPrTU/wRWDPgcbRaPQLPraLvI4E1AE2JfFhLDSqHUQnQ98SUGJMcxRDAdC7x/0pSE3N0O3aawMrDyzqpaUzp9lhK8Y/cii5TXJabm4NtPf866RZys4UcFvManf0daEAvf+dnbZ+guzTNUBMusOJTEF6Wir1F0XodiJhBpNq21R86xMC44EpSvwzq9u/f9f1UmBvty2A2SjqzyLfMcMmp8yRXXoKfxarXLzg7+O/FYi1+4FaHN0yubfh7hqbxMvPPpyyJZvUCg7SZVfA==",
+  "notes": "AI never sees advert lines in bank texts; mic dead-clip measurement"
 }
