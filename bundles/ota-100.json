@@ -1,0 +1,16 @@
+{
+  "seq": 100,
+  "builds": {
+    "ios": [
+      70
+    ],
+    "android": [
+      51
+    ]
+  },
+  "checksum": "004549c1ea29fe027dcb8be41ac3b624591366ba7d30d8a12a652dbab6a0ae73f8aa30841bd0d490b48e5bf9bc3850e156187d27324a3706c5d18b498be26edc893577d7a1d130dcd4ae6cf0a3d3da7aa6f801ad4c15dd432987f8684f7516da80f99b63b0975ea311207521386ef6cac002f51fa4769cd2150923dc755cef4b9025495d403c45423f433050de952169fcbbc65f0778a3ac2a648833eb2a4f7145887a11604b7e823c6c90e05d3af0d72db337f46eadb58056313d599a7407b50770ce0acb53a3c2c27d6616fac2147737b8ee2c6fd992c3b91fcf9b8e5127cf5e37abb7b804dffbad4e66cf4c34de8d33d7a3bb88e99f95714c5306abf8a745",
+  "session_key": "p1N5W8qzSVR04EAov/4MCQ==:n3xnxGw5gZaOxvf/apkvdu+CQKulfGVUy9z8PnkRpKXS/0gPH3m8AYltKB429C8x85vmkBTsid3HV96PZ0PuDKeGsPbEBhhEQQ55tFWIJQlBxEh9yTGm59YqAvdN0Rh6BCeN2I75vKYHI9peX5s+KWP7LIKbph0UDBFqKFWgYUwUkLXSYJR2zRcNtyoFVhTNhC23Tqc3X7CNcL/tvvS5m+x6SEdPx4QGmHGEYZkbaYuRlsSwHyMhRxmH2lj5AGVzKmgzU1rEtUYnsADcLtRoCBf+G+ABG8PqGxBExSencZAceGWuhBqdpzsBCvQpBFRzaH0om56L7QbDkCeEtpnuuw==",
+  "notes": "Stall warning: ignore writes the app gave up on and time spent in the background (no false red line)",
+  "source": "masareefy@decd1a67",
+  "created": "2026-12-19T23:33:03.354Z"
+}
