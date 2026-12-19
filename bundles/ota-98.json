@@ -1,0 +1,16 @@
+{
+  "seq": 98,
+  "builds": {
+    "ios": [
+      70
+    ],
+    "android": [
+      51
+    ]
+  },
+  "checksum": "01d288f0e647d9eb4ea43a8cbb45ca87c6cc2a6b2f76e239f745116bf40949712f1aefce9b19b89c2e5e5899ae875877a32a6c6ecbb2fbfeb33a22aa6d262e8c657c10f6702469d7ce6705d3c74dea0d2d303403c6dd472dedad748c20b808b0c7a3ce13bf36dd51fab04e3c0eaf9105732e5c73620873eece23dd592c1e1fff31430c9df0dbb102fa6c7d60c775ef1d91b10bbc2d55e43f53fc80df532edc1de723e6f01e9fad9c28500e61ae8efcb76068ea51b118f6548a65efd6834913a239623ee8c665fa217593b434952309b45185d66561cd2bd5a306f3ae4bf1d33d643445bc65cefb8464ef495e2cb7de5f4b2cf9ca2ccd69da7ed9b3fa5848df82",
+  "session_key": "xEJ/aftAAqjSaXyoSOv+RA==:CYKKuGSgtwvXgp8qUUJRg3WVdGqwdUx9z23atkD6t/8Na8HN1lUgM9YkktRl8XT4shMmeRFEtNh2H0I3oJDy1JXuq7QA37s1J4MD/uYVVtyMRW0LSw3QZAylzf7dehNQgN6E7+vyowgkIVs8kpVDoJifMn1NSwXnbHZcNomoPdEEmUBNeCzJLtUqM1jrE3VzQnUh1mC/aCKq2BhCLZpRzcp9us96olrejSfGuTJF2w3w4nO9Ut4ROyfzc4VsxPITCyaaiNhNo9ti5XFH/jkn6a6wZ5tbRPM2hnH4cig9itNDIks1Rt1Z4uwDgYMFk1LRwG8KhygVj0vz2PVYSjjguQ==",
+  "notes": "Stuck sync reported to Sentry and shown in Settings; payday month named by most of its days; dropped SMS capture clears its alert",
+  "source": "masareefy@c9341cef",
+  "created": "2026-12-19T16:04:03.801Z"
+}
