@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-98",
-  "seq": 98,
+  "version": "ota-99",
+  "seq": 99,
   "builds": {
     "ios": [
       70
@@ -10,9 +10,9 @@
       51
     ]
   },
-  "bundle": "ota-98",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-98.zip",
-  "checksum": "01d288f0e647d9eb4ea43a8cbb45ca87c6cc2a6b2f76e239f745116bf40949712f1aefce9b19b89c2e5e5899ae875877a32a6c6ecbb2fbfeb33a22aa6d262e8c657c10f6702469d7ce6705d3c74dea0d2d303403c6dd472dedad748c20b808b0c7a3ce13bf36dd51fab04e3c0eaf9105732e5c73620873eece23dd592c1e1fff31430c9df0dbb102fa6c7d60c775ef1d91b10bbc2d55e43f53fc80df532edc1de723e6f01e9fad9c28500e61ae8efcb76068ea51b118f6548a65efd6834913a239623ee8c665fa217593b434952309b45185d66561cd2bd5a306f3ae4bf1d33d643445bc65cefb8464ef495e2cb7de5f4b2cf9ca2ccd69da7ed9b3fa5848df82",
-  "session_key": "xEJ/aftAAqjSaXyoSOv+RA==:CYKKuGSgtwvXgp8qUUJRg3WVdGqwdUx9z23atkD6t/8Na8HN1lUgM9YkktRl8XT4shMmeRFEtNh2H0I3oJDy1JXuq7QA37s1J4MD/uYVVtyMRW0LSw3QZAylzf7dehNQgN6E7+vyowgkIVs8kpVDoJifMn1NSwXnbHZcNomoPdEEmUBNeCzJLtUqM1jrE3VzQnUh1mC/aCKq2BhCLZpRzcp9us96olrejSfGuTJF2w3w4nO9Ut4ROyfzc4VsxPITCyaaiNhNo9ti5XFH/jkn6a6wZ5tbRPM2hnH4cig9itNDIks1Rt1Z4uwDgYMFk1LRwG8KhygVj0vz2PVYSjjguQ==",
-  "notes": "Stuck sync reported to Sentry and shown in Settings; payday month named by most of its days; dropped SMS capture clears its alert"
+  "bundle": "ota-99",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-99.zip",
+  "checksum": "8f10358c38932759120a98d9aea4e4bbc0f7755be753ecf67e10a2bb6d85039fc472fbda12fcfd530e1849fdba0fdf46a67b631eda9b304fd6ac2d799ef01452b34210c16769460cb478bbffc9a085a1459edc376516b9110b0cc743440c827edb0da777f39e71d1edbcfe9f16acfdfb91c01cdab1c87ddab5273c35f4e9e3a393153c2b15b4ca2408e0b7ad717d884a1de177c134d285861213e77a238b038d213407e9c8c087eb9dffade8f2de02441307b04bceedea9c23a33c8bfa3464f1e77184c417de2a1f155adf3f776f261c3dc54d2b158c18e527b2435cd2c76c0e337acd6897b9b3a2415e1ee20486ae7d5628ded2d149674c36239b4941473768",
+  "session_key": "q9MPOxNjumNGDxGfoWf0vA==:gdbs2bXBpg294TP/mayzWKl+gFperVFvm6UKevzQAGr2Rc10Da+j7mlbTG0alqQsR7JqLyKHRKZbQkzHWNW9uSOBl6H1XYRY2OCIQeMi1fmNitGm/DWnWYoX/PzXLm0NfzbDTRgHCEHW/cFfz1PX80SZhiM1Fl9mhebOzgG0A8aIK4eEc9Njx5kUIbsIpQYMpFaAT8bDrGkK6S8VGb9iJ946U++vl/S2sHysXeDSkNMVM53yO2EZB49dAXTdtq+rZKB6o2cJyWV/cVnqkfK2+iVLlBG87MSURuvGkSV5U6WPInRf4QmC6egUDxWHeT/Tj+GOzWrTvv3V7/rFn1Bv+g==",
+  "notes": "Renamed catch-all category no longer blocks sync (re-sends the demotion, revives stuck writes); refused categories reported; Settings stops saying saved online while writes are stuck"
 }

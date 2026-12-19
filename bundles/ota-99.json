@@ -1,0 +1,16 @@
+{
+  "seq": 99,
+  "builds": {
+    "ios": [
+      70
+    ],
+    "android": [
+      51
+    ]
+  },
+  "checksum": "8f10358c38932759120a98d9aea4e4bbc0f7755be753ecf67e10a2bb6d85039fc472fbda12fcfd530e1849fdba0fdf46a67b631eda9b304fd6ac2d799ef01452b34210c16769460cb478bbffc9a085a1459edc376516b9110b0cc743440c827edb0da777f39e71d1edbcfe9f16acfdfb91c01cdab1c87ddab5273c35f4e9e3a393153c2b15b4ca2408e0b7ad717d884a1de177c134d285861213e77a238b038d213407e9c8c087eb9dffade8f2de02441307b04bceedea9c23a33c8bfa3464f1e77184c417de2a1f155adf3f776f261c3dc54d2b158c18e527b2435cd2c76c0e337acd6897b9b3a2415e1ee20486ae7d5628ded2d149674c36239b4941473768",
+  "session_key": "q9MPOxNjumNGDxGfoWf0vA==:gdbs2bXBpg294TP/mayzWKl+gFperVFvm6UKevzQAGr2Rc10Da+j7mlbTG0alqQsR7JqLyKHRKZbQkzHWNW9uSOBl6H1XYRY2OCIQeMi1fmNitGm/DWnWYoX/PzXLm0NfzbDTRgHCEHW/cFfz1PX80SZhiM1Fl9mhebOzgG0A8aIK4eEc9Njx5kUIbsIpQYMpFaAT8bDrGkK6S8VGb9iJ946U++vl/S2sHysXeDSkNMVM53yO2EZB49dAXTdtq+rZKB6o2cJyWV/cVnqkfK2+iVLlBG87MSURuvGkSV5U6WPInRf4QmC6egUDxWHeT/Tj+GOzWrTvv3V7/rFn1Bv+g==",
+  "notes": "Renamed catch-all category no longer blocks sync (re-sends the demotion, revives stuck writes); refused categories reported; Settings stops saying saved online while writes are stuck",
+  "source": "masareefy@e8a26a88",
+  "created": "2026-12-19T17:45:06.108Z"
+}
