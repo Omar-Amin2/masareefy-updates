@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-104",
-  "seq": 104,
+  "version": "ota-106",
+  "seq": 106,
   "builds": {
     "ios": [
       71
@@ -10,9 +10,9 @@
       52
     ]
   },
-  "bundle": "ota-104",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-104.zip",
-  "checksum": "2c3938915dcc9eac7d77ea08e641e4f44c98b15f6bfeedaa76e872aadfa818082ddcdc76a531d1f8dd336adf4eb536d61e171bcc94bab6b4255958d5eaa921cb3a43d2ae74133f8e5bc05ed9e9ce1a6b2dc8490f1debf26bd81ace613d00dab4c06a0f86df38bf69e8d8e0201834776c97f69bda32cb5802659e975d781c1dc4a0acebd2037af96614a510706415f57bcfd979b875877c713e0e4ab1ce896f9cbb4e771a756e0e73452615891f11eecde2af364a70ec792c261b8be50e24082fa6b3198d8db8a8cbda441de1e7f25b43c51d2deb0bf43869f238d8dd381b9966170e45c6c6db86ebec7ca3c6ef726aba05911fb5ee7ca3536a0ccf621a133ade",
-  "session_key": "VRRzCP2+sdxHuTl0n+z27w==:BKQJA9POa7edKl0/HxHL55md7dSol95krC7vwG4GB0CaS05dgFQ0DylceZn6AA70CUPMuDbtOp/hpFsRLmhXZ9Tj6Y4rMgLClOIZgO0a7YV9mhcS4nUk56EgwVptdo3xSFMOaxdEf7Q6jAjYwwQLLnm6iLgyqa7hffMM+ouAH4yXounTcZdrpifZYJI2HQjfqLY4aCzywmeuzG7IdW/uDK/u7a7BG9U4cmhDNgmeLB0lszq1XUfwtmibIMb8tM4Uk45i6dGaZ9qcEHy3CUUS3CoO/cpxC69FTveHb9g+dA//eLPgcd/0R4z+FqJ63jmF9gerYR/61LrdBzPMepJXsQ==",
-  "notes": "Debts: voice keeps notes, asks which line when there are several, «زوّد مبلغ» on the person's screen; Egyptian copy fixes"
+  "bundle": "ota-106",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-106.zip",
+  "checksum": "8582a8da0b960cdcacd5024099bda92f333e47366980af617d9f21b37e359dbae83b0a7a60e399aa0467c281c7bc9f2531850cdf219c053a85de18697a399efdcb298bc0304a302a54386990ebeda451f515c3e0f550b5ca6e0dfac0ad8e646671ae0a463e28373fd63968f9452d67c1830aae8368025ba0c3f172f2debe2a3c4fa8ed5b5c49d0516e060d91f7884a32ceee21d1215e339a965610eb3868bede63bc7a95b6bd7fa5acd08cb416d706c5648147038a11c6de0ad6786b942f014e08853d238e8064e3f55a642fbcb32ef32621e30d2a650b28b1bd28ef27ed53eb64998732df10d0027cfda1d8e345a747341f6ac77303a2db9282078ec8fb48c1",
+  "session_key": "ziIZ1Ml0KU+l5lumja3/yA==:R9LX4kaBQvPmdXqciFiBCoDSu5N05AAAIqr0SiHZ7CGIm4vxFuwjU0FIL/PHedB9CbqFrH4FzOSw/b9AdB0mXfrTKDGz34tgv8z4dqUbGXmcyaloLe7/57fI5kK54aMsaBHTH6dYP6ZD7CTnd2aA7oNUxtzNcHObjNyoBJFFWsC752DBgWdCGEOXAcSONgORpqXvTw/DI+KzydQ+WaENpR9vrAy48PIfSQzYVCTiwzhqThoK0p+xZ8KvFnKJvj367oefsdSx/56D7dJLn0sM1RWvJY7djy2T1rAK1GINCLf1edl4DPw/a5WbDhzB8+EpnYhqVjmsbeJ4t39MUpF9uA==",
+  "notes": "A bank SMS or Apple Pay entry whose save was cut off is logged again; long amounts shrink to fit; Support and Budget no longer scroll when everything fits; small Egyptian copy fixes"
 }

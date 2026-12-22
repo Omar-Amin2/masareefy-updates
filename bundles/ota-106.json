@@ -1,0 +1,16 @@
+{
+  "seq": 106,
+  "builds": {
+    "ios": [
+      71
+    ],
+    "android": [
+      52
+    ]
+  },
+  "checksum": "8582a8da0b960cdcacd5024099bda92f333e47366980af617d9f21b37e359dbae83b0a7a60e399aa0467c281c7bc9f2531850cdf219c053a85de18697a399efdcb298bc0304a302a54386990ebeda451f515c3e0f550b5ca6e0dfac0ad8e646671ae0a463e28373fd63968f9452d67c1830aae8368025ba0c3f172f2debe2a3c4fa8ed5b5c49d0516e060d91f7884a32ceee21d1215e339a965610eb3868bede63bc7a95b6bd7fa5acd08cb416d706c5648147038a11c6de0ad6786b942f014e08853d238e8064e3f55a642fbcb32ef32621e30d2a650b28b1bd28ef27ed53eb64998732df10d0027cfda1d8e345a747341f6ac77303a2db9282078ec8fb48c1",
+  "session_key": "ziIZ1Ml0KU+l5lumja3/yA==:R9LX4kaBQvPmdXqciFiBCoDSu5N05AAAIqr0SiHZ7CGIm4vxFuwjU0FIL/PHedB9CbqFrH4FzOSw/b9AdB0mXfrTKDGz34tgv8z4dqUbGXmcyaloLe7/57fI5kK54aMsaBHTH6dYP6ZD7CTnd2aA7oNUxtzNcHObjNyoBJFFWsC752DBgWdCGEOXAcSONgORpqXvTw/DI+KzydQ+WaENpR9vrAy48PIfSQzYVCTiwzhqThoK0p+xZ8KvFnKJvj367oefsdSx/56D7dJLn0sM1RWvJY7djy2T1rAK1GINCLf1edl4DPw/a5WbDhzB8+EpnYhqVjmsbeJ4t39MUpF9uA==",
+  "notes": "A bank SMS or Apple Pay entry whose save was cut off is logged again; long amounts shrink to fit; Support and Budget no longer scroll when everything fits; small Egyptian copy fixes",
+  "source": "masareefy@633735dc",
+  "created": "2026-12-22T16:52:06.730Z"
+}
