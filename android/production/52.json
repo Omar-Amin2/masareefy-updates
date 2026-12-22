@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-103",
-  "seq": 103,
+  "version": "ota-105",
+  "seq": 105,
   "builds": {
     "ios": [
       71
@@ -10,9 +10,9 @@
       52
     ]
   },
-  "bundle": "ota-102",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-102.zip",
-  "checksum": "742f2386fc0e5717d117c64081bfc78a3987ef41580875df39e33c1d2224fc67c013307228f31eb404708bde9ef88239cad45cf7d6107ebf4a8cf0cb1987ffc2c8790e07a356f46989f7cda315cb845aff74cdd27eaedac8f514f95728ac261e892e0eae4dbe928cc78bc78bdd9fdd6f83e2635fe2b14b6bfa3d3e6f673c6420031c5e86b3e5076141735e105921634c4366a78c4baee89110e64977e2fb9e5a0f995089fcc8362b9de4b251cfaa44b283d73196b1368e6a9e87aed9d8f3dc72a1bbbc7c206c4660522bc3c362e9edc01956f8e3ddb57f08332d594bccef697a2cf787a30c2d6f9944d7058e4f6be68ea190442a95a44db663955286279f9666",
-  "session_key": "CWgAAiPvjvA9RDbJBq/1Xg==:BDIqjmYoZoYYiXckNOs3l3jnrBsCQWQRjX+1vE8CDvygPQwzS5YE9MelFlgJXI28Lv00XG3VxAwC7ePBP8BgFmKJH2mrjye/C2loV/PEGxCfOdmsZ6JlzHi/aUgDukaEPnsQoj94KdYbVsHr37CMhz9fBVQX2FYRY9uzveDkt6XukpyDPPUF0s3ftbm5cXZc6+1rew8ykuAox9vwy7hacNFT6DoW97zBX8+CAN0gYdAKj3nCJEfkrZtp90NS6rPyt4n0Tj4G9t5yVZfdRe5N0v+I4ZvdnJpwkZh57l7XH3g6ujKXSYBx2zn50lo3y/8RSvClUwg0G9Q5Z2+LOPmmHQ==",
-  "notes": "3.1.6 first OTA: no stall warning on wake or over an empty queue (3C); WebView reload is a crumb, not an error (2W)"
+  "bundle": "ota-104",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-104.zip",
+  "checksum": "2c3938915dcc9eac7d77ea08e641e4f44c98b15f6bfeedaa76e872aadfa818082ddcdc76a531d1f8dd336adf4eb536d61e171bcc94bab6b4255958d5eaa921cb3a43d2ae74133f8e5bc05ed9e9ce1a6b2dc8490f1debf26bd81ace613d00dab4c06a0f86df38bf69e8d8e0201834776c97f69bda32cb5802659e975d781c1dc4a0acebd2037af96614a510706415f57bcfd979b875877c713e0e4ab1ce896f9cbb4e771a756e0e73452615891f11eecde2af364a70ec792c261b8be50e24082fa6b3198d8db8a8cbda441de1e7f25b43c51d2deb0bf43869f238d8dd381b9966170e45c6c6db86ebec7ca3c6ef726aba05911fb5ee7ca3536a0ccf621a133ade",
+  "session_key": "VRRzCP2+sdxHuTl0n+z27w==:BKQJA9POa7edKl0/HxHL55md7dSol95krC7vwG4GB0CaS05dgFQ0DylceZn6AA70CUPMuDbtOp/hpFsRLmhXZ9Tj6Y4rMgLClOIZgO0a7YV9mhcS4nUk56EgwVptdo3xSFMOaxdEf7Q6jAjYwwQLLnm6iLgyqa7hffMM+ouAH4yXounTcZdrpifZYJI2HQjfqLY4aCzywmeuzG7IdW/uDK/u7a7BG9U4cmhDNgmeLB0lszq1XUfwtmibIMb8tM4Uk45i6dGaZ9qcEHy3CUUS3CoO/cpxC69FTveHb9g+dA//eLPgcd/0R4z+FqJ63jmF9gerYR/61LrdBzPMepJXsQ==",
+  "notes": "Debts: voice keeps notes, asks which line when there are several, «زوّد مبلغ» on the person's screen; Egyptian copy fixes"
 }
