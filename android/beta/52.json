@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-106",
-  "seq": 106,
+  "version": "ota-108",
+  "seq": 108,
   "builds": {
     "ios": [
       71
@@ -10,9 +10,9 @@
       52
     ]
   },
-  "bundle": "ota-106",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-106.zip",
-  "checksum": "8582a8da0b960cdcacd5024099bda92f333e47366980af617d9f21b37e359dbae83b0a7a60e399aa0467c281c7bc9f2531850cdf219c053a85de18697a399efdcb298bc0304a302a54386990ebeda451f515c3e0f550b5ca6e0dfac0ad8e646671ae0a463e28373fd63968f9452d67c1830aae8368025ba0c3f172f2debe2a3c4fa8ed5b5c49d0516e060d91f7884a32ceee21d1215e339a965610eb3868bede63bc7a95b6bd7fa5acd08cb416d706c5648147038a11c6de0ad6786b942f014e08853d238e8064e3f55a642fbcb32ef32621e30d2a650b28b1bd28ef27ed53eb64998732df10d0027cfda1d8e345a747341f6ac77303a2db9282078ec8fb48c1",
-  "session_key": "ziIZ1Ml0KU+l5lumja3/yA==:R9LX4kaBQvPmdXqciFiBCoDSu5N05AAAIqr0SiHZ7CGIm4vxFuwjU0FIL/PHedB9CbqFrH4FzOSw/b9AdB0mXfrTKDGz34tgv8z4dqUbGXmcyaloLe7/57fI5kK54aMsaBHTH6dYP6ZD7CTnd2aA7oNUxtzNcHObjNyoBJFFWsC752DBgWdCGEOXAcSONgORpqXvTw/DI+KzydQ+WaENpR9vrAy48PIfSQzYVCTiwzhqThoK0p+xZ8KvFnKJvj367oefsdSx/56D7dJLn0sM1RWvJY7djy2T1rAK1GINCLf1edl4DPw/a5WbDhzB8+EpnYhqVjmsbeJ4t39MUpF9uA==",
-  "notes": "A bank SMS or Apple Pay entry whose save was cut off is logged again; long amounts shrink to fit; Support and Budget no longer scroll when everything fits; small Egyptian copy fixes"
+  "bundle": "ota-108",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-108.zip",
+  "checksum": "2cfde78d5eb943928c8e07736eb6c9d1ff0adb7d89074ba49ff1ad0f10e416b767b4fbb524fe95f3f77e71cd922769a1ce617983a957a634e9f305340939c935ee898c3d496c8f5aca568e99c02f2ff0237ac0c48ca74ab0dd3b3444906b20d614c1e7be0e4379da7a27e7f3e1f55eae7dfd68b8cd9af3377323fe64b0c36e1052e7a618475a022ec84b6964947d73e9a355966e5de6e787defd75bbf822e007c6945cf0e94c66c8a4958189f57ec10129f021fb88243bbc83275c9f740a3dd78833f275716166498bd483d35374a5dd5b1d6303c7b56003e68915649ca3643155d31df485f49cdd24498a14a46c20e3476949387b0188050f7c30b8a2fafaa6",
+  "session_key": "Gw38v9gTBkoEELysnoKB0A==:Tttu5iH5WD/Lh9fJVGMPYsxky6eoo9tZXLSzZXZuuuqdUG7Q7OEeHUKAqmxM+Dx9ug2Q+CKQMfWjpkCAyYf/pYkN4t/67ijnT8t1534aZx85lenONehuw4m9DIesaYO9vQp8/k4XekvEYUc7Tf06VfE/BthQPAa4cCZ5UPA4jE1S/GJWqsrOFH26ip4TkbuB1AuRJ7Cta83E/603zQ8pLqQMNtJg+poulJYuvRcM5M0UQjvDTPPwucVdbS9knt1atI7imHXCoqUDe4sgqqVclbwEtrXUKuWX/ErBTnTkcuN8f+e2/lb9yPxIVEFZAHEJ/E1bd/q67OVHO+O9430nAg==",
+  "notes": "Badge keeps counting auto-logged payments; edits, bills, goals and debts no longer lost or undone while syncing; a lost sign-in asks you to sign in again"
 }
