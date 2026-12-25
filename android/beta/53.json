@@ -1,15 +1,18 @@
 {
   "v": 1,
-  "version": "ota-110",
-  "seq": 110,
+  "version": "ota-112",
+  "seq": 112,
   "builds": {
+    "ios": [
+      74
+    ],
     "android": [
       53
     ]
   },
-  "bundle": "ota-110",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-110.zip",
-  "checksum": "98f84fd91fbdfaba1cab55e425d32e2641b8edbfb5355b89308611fdf56f5b26ffc87ce948cea663460f4e70884b1f7437feff0d0f3be57675c90e58a9453bfd31cf4fab2322afb0e6ee6ac80a8074b0af7944fb89fbd7835064b3dc7db4fcac3a8895c69fcd5a583e22009161b184d4b3d14263a7d7459ce233ea7e4c6ea40b64b48fc66f8adacfd3fe9fde1b59ed0be4476346cd58c7751a38499743070f1535376f0d41a8dc826a62cee61efca8e705169af6a99bffc07b5ed8bbc3a9baeb836866bda07f58e4822b6c05304df45b86b748687f3c7d79a3e002e4556e4cf7e752227e76ff956fd21d0e00b63ac0eaf96ba3659f6754ede289c0cc0335718a",
-  "session_key": "NzYY+FT3dylrMrmbohErtQ==:VSQjwqkA31OsL8zVgWEvkUZ7euVNfqbJwC/Bbmaq4C9pZ7YCY1ipv66EaPR43ydpG1M7aN7ALFUW9z7/HgHzUitV4R/m5W/kKc3omF4xpEuXwSou4WGhiMblTcsoVShM/DWHMGnBwzQjgVTHAMiNn049+RqIL+VasFg1++KLR/ieYAVIcaOhStUqZgUVvU+paPl03bJCz22PtEbyEVZxup0+fKQR7wOWDtS66hGgCEn3YU00TgBlbBlLgVAtEf46iZAXMP8VkjQsm+npPTz7wXkpBPf1Pz9uVvt+GAc2QTqiglIqO9jsYIu6nXHBOKeaGrrEgioHwQBwJj9XflMCAA==",
-  "notes": "Savings percentage on Home; early or late salary moves one month's start; debts: turning a logged entry into a loan no longer changes your balance twice"
+  "bundle": "ota-112",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-112.zip",
+  "checksum": "65041382e157958c5313d61a48867d6840d7a183a6f24bd9fc2b6d65725d17526ea326318eb19130683a934984d1d7b9f3a1edd65c9c8ea1e88bc842a2067ea7d061aaa83ab4414f3c59d5023d90825c5eeda8d74ae677c341be775b060e74de3019390d222f71c33d730bc9a1e0e30ef28ad4a31eeb8ed2dd89c6465976211dac94f00420eda32267be5938f870f14e5c1489096f0663d20b7cd5c3755b63b27219e40dde9f9a5150afcc414aac9065da0e1084cd5e735c524869473b1130367ccb73236c99f39e88a5a84a839dba4304dd713190432ae89a8f5ae4a5d7b73e970e2d169329702cf290544b9e32605d9741418b8ff13913613a032b300d08cf",
+  "session_key": "x8TX8lKAd6jpGKZDYS5Ysw==:ojkeFK6ngv+WXl9KEbuJ1JsVKgwMWVgwk5kiiGdGzAj8dn2zrOjFO3TzM1UCvBueXyF8aXZAtZrZkDJEE/qYa/8UuuINZEJCIJNz+bS7jGgUWxmLAofcbp26zKUeAaYzbvo+GxDzEn7ALJ8ABVMwBQBzCkexBOXCD0NEklnf8xgri+oC/D7++SI2tKNjiy8/8Za83Vbu+jSEsA8238Wivabc8fc7UyGR8B0Uzu5VME+Li2dIQhoPvuQ/b4doraUWptJG6S7kKt+IQPLHMkDGYsYS8iRP439dP3rzKpTCx+XMHkFHIq/KpZTYkFOYg+vkEnF5g818G+GIthzqAnZP4g==",
+  "notes": "Salary early or late, savings percentage, debts fix, salary card fix, sign in again after a lost sign-in"
 }
