@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "version": "ota-113",
+  "seq": 113,
+  "builds": {
+    "ios": [
+      74
+    ],
+    "android": [
+      53
+    ]
+  },
+  "bundle": "ota-112",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-112.zip",
+  "checksum": "65041382e157958c5313d61a48867d6840d7a183a6f24bd9fc2b6d65725d17526ea326318eb19130683a934984d1d7b9f3a1edd65c9c8ea1e88bc842a2067ea7d061aaa83ab4414f3c59d5023d90825c5eeda8d74ae677c341be775b060e74de3019390d222f71c33d730bc9a1e0e30ef28ad4a31eeb8ed2dd89c6465976211dac94f00420eda32267be5938f870f14e5c1489096f0663d20b7cd5c3755b63b27219e40dde9f9a5150afcc414aac9065da0e1084cd5e735c524869473b1130367ccb73236c99f39e88a5a84a839dba4304dd713190432ae89a8f5ae4a5d7b73e970e2d169329702cf290544b9e32605d9741418b8ff13913613a032b300d08cf",
+  "session_key": "x8TX8lKAd6jpGKZDYS5Ysw==:ojkeFK6ngv+WXl9KEbuJ1JsVKgwMWVgwk5kiiGdGzAj8dn2zrOjFO3TzM1UCvBueXyF8aXZAtZrZkDJEE/qYa/8UuuINZEJCIJNz+bS7jGgUWxmLAofcbp26zKUeAaYzbvo+GxDzEn7ALJ8ABVMwBQBzCkexBOXCD0NEklnf8xgri+oC/D7++SI2tKNjiy8/8Za83Vbu+jSEsA8238Wivabc8fc7UyGR8B0Uzu5VME+Li2dIQhoPvuQ/b4doraUWptJG6S7kKt+IQPLHMkDGYsYS8iRP439dP3rzKpTCx+XMHkFHIq/KpZTYkFOYg+vkEnF5g818G+GIthzqAnZP4g==",
+  "notes": "Salary early or late, savings percentage, debts fix, salary card fix, sign in again after a lost sign-in"
+}
