@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "version": "ota-110",
+  "seq": 110,
+  "builds": {
+    "android": [
+      53
+    ]
+  },
+  "bundle": "ota-110",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-110.zip",
+  "checksum": "98f84fd91fbdfaba1cab55e425d32e2641b8edbfb5355b89308611fdf56f5b26ffc87ce948cea663460f4e70884b1f7437feff0d0f3be57675c90e58a9453bfd31cf4fab2322afb0e6ee6ac80a8074b0af7944fb89fbd7835064b3dc7db4fcac3a8895c69fcd5a583e22009161b184d4b3d14263a7d7459ce233ea7e4c6ea40b64b48fc66f8adacfd3fe9fde1b59ed0be4476346cd58c7751a38499743070f1535376f0d41a8dc826a62cee61efca8e705169af6a99bffc07b5ed8bbc3a9baeb836866bda07f58e4822b6c05304df45b86b748687f3c7d79a3e002e4556e4cf7e752227e76ff956fd21d0e00b63ac0eaf96ba3659f6754ede289c0cc0335718a",
+  "session_key": "NzYY+FT3dylrMrmbohErtQ==:VSQjwqkA31OsL8zVgWEvkUZ7euVNfqbJwC/Bbmaq4C9pZ7YCY1ipv66EaPR43ydpG1M7aN7ALFUW9z7/HgHzUitV4R/m5W/kKc3omF4xpEuXwSou4WGhiMblTcsoVShM/DWHMGnBwzQjgVTHAMiNn049+RqIL+VasFg1++KLR/ieYAVIcaOhStUqZgUVvU+paPl03bJCz22PtEbyEVZxup0+fKQR7wOWDtS66hGgCEn3YU00TgBlbBlLgVAtEf46iZAXMP8VkjQsm+npPTz7wXkpBPf1Pz9uVvt+GAc2QTqiglIqO9jsYIu6nXHBOKeaGrrEgioHwQBwJj9XflMCAA==",
+  "notes": "Savings percentage on Home; early or late salary moves one month's start; debts: turning a logged entry into a loan no longer changes your balance twice"
+}
