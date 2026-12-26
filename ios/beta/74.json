@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-114",
-  "seq": 114,
+  "version": "ota-115",
+  "seq": 115,
   "builds": {
     "ios": [
       74
@@ -10,9 +10,9 @@
       53
     ]
   },
-  "bundle": "ota-114",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-114.zip",
-  "checksum": "40ccce83cdadc889679e552584df16a6a961b5932f6d7190fff0ef579594854594d9839b8d72bcda0e35edd4fcd609ec4aa15d26499c316d2c4d491d5337d9d05172846debc881f1766e432d18fc4ddc6b6e26ca28180717513834ad52d41dd68ad840bdfc512bf50e59a3c2a38ef0cca7a93c094b36b2d39830c4c57f073e40671cc70ced9394f96c7952d5ef2b7add0a37c5d2b0831bd5ddcd9b4cd129517e2a6f777c316a43c501d623e5e7a274455551b716e97306ca959d8ed8e9994a0ef76a84588ce81d4737c3279c3385e4983db6ab5f56d965e845722b1ce488547c0ec5a28af41f324ef4901c62fa954acdf6bc103433626d449cdf0ead643d7e16",
-  "session_key": "HHwZC3faJhyHlKt+RUs8yg==:MjrrB8B514+xsXlFJUiA1wQLzOvQW5TduRtJB6dlLzJYmO9x18CNngbgMT1DUCxBGXePetndgGGW0D36Iwaf+yAY6B1SIH8+hXL7IQuhhk5N0xaEnrwJRig1Y7FrILGiYB43hq7gHof52n6bA+IoIxaEBGzQIgmflyBqHbNXi2CCevf/p8YheBfZ0H4xFM4ti7NnqbBasXnc3Pon/uEy7bXE/MJfeSFnjOdxDODB+aVxbW132m5GZFfe/8Q2KUX+afueSS7w+EK1Nj5CuvRRdX3IIU6ipCbp76M1XIPrOPOUdGvkJyja4VOuFm4FH4BbTG8agofDNhnM4XzFNQ8Dhg==",
-  "notes": "Salary day this time or every month, savings percentage in goals, clearer voice check screen, budget row, category sync fix"
+  "bundle": "ota-115",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-115.zip",
+  "checksum": "03b04841b978ccee8236d8230cc5a993fc4742f7735c849d3b5c0a1ecbd8c6c2b806d449c1a83a596939724b8472f6f26ed30bd8db07882f042f89a1dc58e70418248c1ae6d71a4d545d297ac5adf754c8e4cdebe592155bd5550b832b9c34b5dcf902152198a415298b7f97b0aa1cd793ba3b6fa2916ebc2852d1f5790f369dab06ee9254cf1d191ef497fefc2e22c5a7813c539707501adab6c0bb16ebee5cc52b358d4a1205bf7bcf9b8b7f7fa0c6498710d4e5bb5f0293d6eee82aa7c65a82366b4806bbcdd21ec5a027b30f1017b720e6aeabf75310f596efce88399aa9e06ed5dfba8e312137c08839e60222aafa56bce70f4be781ba627926175b6538",
+  "session_key": "QMCb4wrikF/M8rpTySpnlA==:ke+3muQhHmGMiKlJlwMFYa7jouUmPqmacxnNclXOxqQCKbdtni8b1m/sIHyRLaioMcjzpCH0ybe52npP+6ktHOvK921OxvhH441ktRPNZHp3kkDJGdGZD+ohL/6qzXpaVGWYnkLuc/V8gU0/1QWrMgfmvlTyAqtS3nb8sSanx21AKPjiduMR7MeXPUXV6E4B2u16UwdbW/zLeMCGlNFV43UrNKNMc7kXSi3qlNwYkpDFuuvRHlu6kTdyRM0GFJRuzITKg9Rd8yrWNBI8Fk1F69lCRdWzWLJZp4vTHyTA7hZpgwjIi8pwsYmc9MRkpn/Y4uiHzk3fwaueEXUqJom1Iw==",
+  "notes": "A deleted salary moved to today starts this month, and the question names the month"
 }
