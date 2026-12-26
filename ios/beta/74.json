@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-112",
-  "seq": 112,
+  "version": "ota-114",
+  "seq": 114,
   "builds": {
     "ios": [
       74
@@ -10,9 +10,9 @@
       53
     ]
   },
-  "bundle": "ota-112",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-112.zip",
-  "checksum": "65041382e157958c5313d61a48867d6840d7a183a6f24bd9fc2b6d65725d17526ea326318eb19130683a934984d1d7b9f3a1edd65c9c8ea1e88bc842a2067ea7d061aaa83ab4414f3c59d5023d90825c5eeda8d74ae677c341be775b060e74de3019390d222f71c33d730bc9a1e0e30ef28ad4a31eeb8ed2dd89c6465976211dac94f00420eda32267be5938f870f14e5c1489096f0663d20b7cd5c3755b63b27219e40dde9f9a5150afcc414aac9065da0e1084cd5e735c524869473b1130367ccb73236c99f39e88a5a84a839dba4304dd713190432ae89a8f5ae4a5d7b73e970e2d169329702cf290544b9e32605d9741418b8ff13913613a032b300d08cf",
-  "session_key": "x8TX8lKAd6jpGKZDYS5Ysw==:ojkeFK6ngv+WXl9KEbuJ1JsVKgwMWVgwk5kiiGdGzAj8dn2zrOjFO3TzM1UCvBueXyF8aXZAtZrZkDJEE/qYa/8UuuINZEJCIJNz+bS7jGgUWxmLAofcbp26zKUeAaYzbvo+GxDzEn7ALJ8ABVMwBQBzCkexBOXCD0NEklnf8xgri+oC/D7++SI2tKNjiy8/8Za83Vbu+jSEsA8238Wivabc8fc7UyGR8B0Uzu5VME+Li2dIQhoPvuQ/b4doraUWptJG6S7kKt+IQPLHMkDGYsYS8iRP439dP3rzKpTCx+XMHkFHIq/KpZTYkFOYg+vkEnF5g818G+GIthzqAnZP4g==",
-  "notes": "Salary early or late, savings percentage, debts fix, salary card fix, sign in again after a lost sign-in"
+  "bundle": "ota-114",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-114.zip",
+  "checksum": "40ccce83cdadc889679e552584df16a6a961b5932f6d7190fff0ef579594854594d9839b8d72bcda0e35edd4fcd609ec4aa15d26499c316d2c4d491d5337d9d05172846debc881f1766e432d18fc4ddc6b6e26ca28180717513834ad52d41dd68ad840bdfc512bf50e59a3c2a38ef0cca7a93c094b36b2d39830c4c57f073e40671cc70ced9394f96c7952d5ef2b7add0a37c5d2b0831bd5ddcd9b4cd129517e2a6f777c316a43c501d623e5e7a274455551b716e97306ca959d8ed8e9994a0ef76a84588ce81d4737c3279c3385e4983db6ab5f56d965e845722b1ce488547c0ec5a28af41f324ef4901c62fa954acdf6bc103433626d449cdf0ead643d7e16",
+  "session_key": "HHwZC3faJhyHlKt+RUs8yg==:MjrrB8B514+xsXlFJUiA1wQLzOvQW5TduRtJB6dlLzJYmO9x18CNngbgMT1DUCxBGXePetndgGGW0D36Iwaf+yAY6B1SIH8+hXL7IQuhhk5N0xaEnrwJRig1Y7FrILGiYB43hq7gHof52n6bA+IoIxaEBGzQIgmflyBqHbNXi2CCevf/p8YheBfZ0H4xFM4ti7NnqbBasXnc3Pon/uEy7bXE/MJfeSFnjOdxDODB+aVxbW132m5GZFfe/8Q2KUX+afueSS7w+EK1Nj5CuvRRdX3IIU6ipCbp76M1XIPrOPOUdGvkJyja4VOuFm4FH4BbTG8agofDNhnM4XzFNQ8Dhg==",
+  "notes": "Salary day this time or every month, savings percentage in goals, clearer voice check screen, budget row, category sync fix"
 }

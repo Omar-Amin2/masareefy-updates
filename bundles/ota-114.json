@@ -1,0 +1,16 @@
+{
+  "seq": 114,
+  "builds": {
+    "ios": [
+      74
+    ],
+    "android": [
+      53
+    ]
+  },
+  "checksum": "40ccce83cdadc889679e552584df16a6a961b5932f6d7190fff0ef579594854594d9839b8d72bcda0e35edd4fcd609ec4aa15d26499c316d2c4d491d5337d9d05172846debc881f1766e432d18fc4ddc6b6e26ca28180717513834ad52d41dd68ad840bdfc512bf50e59a3c2a38ef0cca7a93c094b36b2d39830c4c57f073e40671cc70ced9394f96c7952d5ef2b7add0a37c5d2b0831bd5ddcd9b4cd129517e2a6f777c316a43c501d623e5e7a274455551b716e97306ca959d8ed8e9994a0ef76a84588ce81d4737c3279c3385e4983db6ab5f56d965e845722b1ce488547c0ec5a28af41f324ef4901c62fa954acdf6bc103433626d449cdf0ead643d7e16",
+  "session_key": "HHwZC3faJhyHlKt+RUs8yg==:MjrrB8B514+xsXlFJUiA1wQLzOvQW5TduRtJB6dlLzJYmO9x18CNngbgMT1DUCxBGXePetndgGGW0D36Iwaf+yAY6B1SIH8+hXL7IQuhhk5N0xaEnrwJRig1Y7FrILGiYB43hq7gHof52n6bA+IoIxaEBGzQIgmflyBqHbNXi2CCevf/p8YheBfZ0H4xFM4ti7NnqbBasXnc3Pon/uEy7bXE/MJfeSFnjOdxDODB+aVxbW132m5GZFfe/8Q2KUX+afueSS7w+EK1Nj5CuvRRdX3IIU6ipCbp76M1XIPrOPOUdGvkJyja4VOuFm4FH4BbTG8agofDNhnM4XzFNQ8Dhg==",
+  "notes": "Salary day this time or every month, savings percentage in goals, clearer voice check screen, budget row, category sync fix",
+  "source": "masareefy@3141e446",
+  "created": "2026-12-26T09:21:22.069Z"
+}
