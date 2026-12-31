@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "version": "ota-118",
+  "seq": 118,
+  "builds": {
+    "ios": [
+      80
+    ],
+    "android": [
+      54
+    ]
+  },
+  "bundle": "ota-117",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-117.zip",
+  "checksum": "3615d0825d3973efdd578baba1de32b86d0c6187a3115fdf0551aad4d01afcb748058f67abd5e3f0d8e757d64981e19662207db30ab6813de3877899991b286a42dd4716c63fa0b22322ccb39718eae4da755c7a17881e4bd6c2fd794ade395877836dcb78ba7b9613fa1fc5a71f1d3c560417ecc42f958cd71ed562973c000cb9600151e44949dcf6c59576ad45de5fb0b32683f0d378e7396e395531b4c809544d1313c94c260c8e6f3a31c77ce5fe39b78146b74d17a2485f967cb45b361440183dfd968312ebd37c78396f8082033554bc12d4a3a5251de911321ff8258664b0f0a4187131db4935329dd0d15505e9a7a515a8d803e71f6e9b936125deea",
+  "session_key": "pSKfCb3duoX3/Q9kJZ6iZw==:nNwTKOoCEe0UrCpf9caFcNnrCjL0UXsJZDSwb8gDKL6Zqpei9mlBcAzE0DdClPyiR/TgWkGgLsHL9PvlrJvUGG9Qa+1Y4TdHHp16itG0nW3GTTC9UeErE9b9xaV4qeo56JjnqCfp+NhVsc24YBRf4tW44qtd/2LUZbktI9+dfTHelArotLGQhkn4q+LeaaRgLeIm+Zg+6OO/lS+xAsbjshtVr4yr9cVnqHvKBFXS7jZqU+xvkepS2fEwSe65kEE+MLmC4gEbloPrDTRSuhoWx+qLSlo9wuIfeFiJiK18JCl8C848SAOuHyVJ4XqcR6oMGBOROIno4gMRT9Xe6h1B6g==",
+  "notes": "Choose which places count in You have, amounts stay hidden on places and debts, clearer review card, same person in Arabic and English, new invite links, category sync fix"
+}
