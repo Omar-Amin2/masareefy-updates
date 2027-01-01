@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "ota-120",
-  "seq": 120,
+  "version": "ota-122",
+  "seq": 122,
   "builds": {
     "ios": [
       80
@@ -10,9 +10,9 @@
       54
     ]
   },
-  "bundle": "ota-119",
-  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-119.zip",
-  "checksum": "859cbef44aea9d3e0e27a3a2bb378801ee1b47ead6331f78eb087c5ec92672e479b343f7a2b04285e93dfeba8f9ef7994064e94d12590f32042ae5b4edbfe06532a5675190ec26310d1b3e63c8e5a4dce4fba6aafea0dff3de49ef7ceaf749ed5874be6b96bd2897325ae5f7d425122f2a43e8db38d1a86c61422cbaa73433f282ea88169e357ec868bc7be72fd835daed38f8802fd1c74161edc4875b9320b37978422bce924d76d1a02b4f2a6e5b46b97a1b80cae2ec43319169089b7fe90285926d71b656e101af6971dccd15f335b9aa1206640b365f2564ed160a430950008d92119cd972d8da67717081dde28d04ae1ef2db42878f45146b2a45800ba6",
-  "session_key": "9isjMsu7MaGIdcLmJHUtrg==:ZSP2DwS1UTnM3J+X71IalulWP1y1h6T9BHehqHzHk1GSB1HALh5/NVGD+vTBd6hInxGLdkO5cNm5cBt3FFnf5uXQ/rTAL/sh9LYrpxbzpYjGhRIAoSvv0UFuj5qdi+qF+jf0hyXHF8xDUl1jMFpeb6nEN1c+B3BBzffexHsVqIeYpyzVfUd1w+2anJIUSEyh67svX76rT18EzsAa6Se3+7B56OOWFIEfFSsN9EW/lYWx6mnQVniN1NJUvkIfpWyd83NC4kLYH0U57IrHVMZObQqMPSOae4ydkk2duzsLMU6UEj1JdDpKiKDH/OEBJ+bvOujzEUxF7Y7LL4ABnBivwg==",
-  "notes": "Asks if money moved between your own accounts, import shows the rows it left out, a guide to outside-budget entries, clearer debt delete and voice messages, safer installment matching, weekly notes"
+  "bundle": "ota-121",
+  "url": "https://omar-amin2.github.io/masareefy-updates/bundles/ota-121.zip",
+  "checksum": "2644ae0cb88126d1255188c775c82b9800f8035cb5dbe82befa43e2f421bd72c5413c428ce603ae1034df09919ae908fe6a22c20bbeae2fa324bb952324cc195790f50976618368461fb3f16be49d95e091cfa96a74a5b63308e8884a73ddf2f7a09735e62beaef4707b47855473cefa0efe5301afd12f7489ddc2ace370c4fbce9b102f9db6d7f81469e4fa661b27f12a59ede1496cb6090a970e4b978607fe30e8f2e1ab13c8a0758e292101a79d6a8e77260d71085363ca997ebc9bf2efd3d3f34fffc043b09d797d4c55e3b6b2ac16212ecad5e0c03f926712c74c4aea40635ea65dd7c02ac5f7eb22e9bb3e242817927455548fd990a2a1013e295a35f0",
+  "session_key": "0WaNd54ZtrBkz7E10salHA==:cZAM1W3HXzthTgjEFBMxEL1ln9HUcXpp7ZXNTU46E994IWE+tHtJmtSmB7vApPN5PeLLWrgRX5C1XKmpF+x46abLu+0/Mu6+EKedcjB2cKTL2oCPYEyNvtHKNCZvGSCN0yxgeLin362UKHR9BR4eJtAQbFyctowEABTq6ndc10FHZzaejZUxVjPVxtfGFcKno6ReLLEB+IFcZwgMH36y0sQJlo0S9a2c11Axg6HI1wlHw2NBUdQvnBKd9TphckOPDbAwV2Etl/CHbZskw9NzS47gIpMQZ9uTBr9R2g5tAiHKUNVcrems2fTaL9kjc7wESxFSc0+Xq7VnbpF7BqANow==",
+  "notes": "Voice: family names match in Arabic and English, forgive part of a debt, pick the debt when the name is not found; fewer false sync warnings"
 }
